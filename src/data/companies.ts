@@ -1120,6 +1120,68 @@ export const companies: readonly Company[] = [
     }
   },
   {
+    slug: 'naaleens',
+    verified: true,
+    name: 'Naaleens',
+    logo: '/empresas/naaleens.webp',
+    logoDark: true,
+    region: {
+      es: 'Puebla, México',
+      en: 'Puebla, Mexico'
+    },
+    shortDescription: {
+      es: 'Naaleens es la red social de salud donde los profesionales de la salud y pacientes se conocen, conversan y se atienden, todo en el mismo lugar.',
+      en: 'Naaleens is the health social network where health professionals and patients meet, talk, and connect for care, all in the same place.'
+    },
+    industries: ['healthtech'],
+    problem: {
+      es: 'Antes de pagar una consulta, el paciente no sabe cómo atiende el profesional que eligió. Lo conoció en redes, lo buscó en otro sitio, agendó por teléfono y después le escribe por WhatsApp; la receta y las indicaciones quedan en papel.',
+      en: 'Before paying for a consultation, the patient doesn’t know how the professional they chose provides care. They found them on social media, looked them up on another site, booked by phone and then message them on WhatsApp; the prescription and instructions end up on paper.'
+    },
+    solution: {
+      es: 'El paciente ve a profesionales de la salud explicar en video y en vivo, revisa su perfil, la cédula que respalda su título y las estrellas de quienes de verdad atendió. Le escribe sin pedirle su número, agenda la consulta presencial o por videollamada y recibe en su teléfono la receta, las indicaciones y la próxima cita. El profesional, por su parte, tiene ahí mismo y sin costo sus herramientas para atender: agenda, expediente, receta, cobro y teleconsulta.',
+      en: 'The patient watches health professionals explain on video and live, checks their profile, the professional license (cédula) that backs their degree, and the stars from the people they actually treated. They message the professional without asking for their number, book an in-person or video consultation, and receive the prescription, instructions and next appointment on their phone. The professional, for their part, has their tools for providing care right there, free of charge: calendar, medical records, prescriptions, payments and teleconsultation.'
+    },
+    catalog: [
+      {
+        name: { es: 'Red social de salud', en: 'Health social network' },
+        description: {
+          es: 'Videos y transmisiones en vivo donde los profesionales de la salud explican lo que saben; junto a cada nombre, la cédula que respalda su título.',
+          en: 'Videos and live streams where health professionals explain what they know; next to each name, the professional license (cédula) that backs their degree.'
+        }
+      },
+      {
+        name: { es: 'Mi Profesión', en: 'My Profession' },
+        description: {
+          es: 'Las herramientas del profesional para atender, sin costo: mensajes con sus pacientes, agenda, expediente, receta, cobro y teleconsulta.',
+          en: 'The professional’s tools for providing care, free of charge: messages with their patients, calendar, medical records, prescriptions, payments and teleconsultation.'
+        }
+      },
+      {
+        name: { es: 'Mi Salud', en: 'My Health' },
+        description: {
+          es: 'El portal personal del paciente: sus citas, sus medicinas con recordatorio, los profesionales que lo atienden, su expediente y quién puede verlo, siempre en su teléfono.',
+          en: 'The patient’s personal portal: their appointments, their medications with reminders, the professionals who treat them, their medical record and who can see it, always on their phone.'
+        }
+      },
+      {
+        name: { es: 'Pregúntale a Naaleens', en: 'Ask Naaleens' },
+        description: {
+          es: 'Un asistente de investigación que responde preguntas de salud con evidencia científica y cita la fuente de cada respuesta.',
+          en: 'A research assistant that answers health questions with scientific evidence and cites the source of each answer.'
+        }
+      }
+    ],
+    contact: {
+      person: 'Diego Alberto Juárez Salazar',
+      role: 'Founder',
+      website: 'https://naaleens.com/',
+      demo: 'https://demo.naaleens.com/',
+      email: 'diego.js132@gmail.com',
+      phone: '+52 221 527 2508'
+    }
+  },
+  {
     slug: 'nemiki',
     verified: true,
     name: 'Nemiki',
