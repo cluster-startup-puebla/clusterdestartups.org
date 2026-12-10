@@ -6,7 +6,7 @@ import { buildMetadata } from "@/modules/cores/site/src/services/page-metadata";
 import { latestPosts } from "@/modules/features/blog/src/services/markdown";
 import { About } from "@/modules/features/pages/src/sections/home/about";
 import { Activity, type ActivityPlace, type ActivityTotal } from "@/modules/features/pages/src/sections/home/activity";
-import { AlliesMarquee } from "@/modules/features/pages/src/sections/home/allies-marquee";
+import { Allies } from "@/modules/features/pages/src/sections/home/allies";
 import { ClosingCta } from "@/modules/features/pages/src/sections/home/closing-cta";
 import { CompaniesStrip } from "@/modules/features/pages/src/sections/home/companies-strip";
 import { Hero, heroPreload } from "@/modules/features/pages/src/sections/home/hero";
@@ -76,7 +76,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         description={t("hero.description")}
         primaryCta={t("hero.primaryCta")}
       />
-      <AlliesMarquee
+      <Allies
         label={t("allies.label")}
         logos={[
           {

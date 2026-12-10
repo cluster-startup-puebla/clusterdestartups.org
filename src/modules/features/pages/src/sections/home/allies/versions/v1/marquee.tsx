@@ -1,29 +1,7 @@
-interface AllyLogo {
-  src: string;
-  alt: string;
-  /** Height utilities. The default matches a square or crest. Wordmarks override it so the cap height matches. */
-  frame?: string;
-}
-
-interface AllyCluster {
-  logos: AllyLogo[];
-  /** Lockups need more air than crests. */
-  roomy?: boolean;
-}
-
-type AllyItem = AllyLogo | AllyCluster;
-
-interface AlliesMarqueeProps {
-  label: string;
-  logos: AllyItem[];
-}
+import { isCluster, type AlliesProps, type AllyLogo } from "../../types";
 
 const COPIES = 4;
 const DEFAULT_FRAME = "h-12 w-auto sm:h-14";
-
-function isCluster(item: AllyItem): item is AllyCluster {
-  return "logos" in item;
-}
 
 function AllyImage({ logo, hidden }: { logo: AllyLogo; hidden: boolean }) {
   return (
@@ -38,7 +16,7 @@ function AllyImage({ logo, hidden }: { logo: AllyLogo; hidden: boolean }) {
   );
 }
 
-function AllyGroup({ logos, copy }: { logos: AllyItem[]; copy: number }) {
+function AllyGroup({ logos, copy }: { logos: AlliesProps["logos"]; copy: number }) {
   const hidden = copy > 0;
 
   return (
@@ -63,7 +41,8 @@ function AllyGroup({ logos, copy }: { logos: AllyItem[]; copy: number }) {
   );
 }
 
-export function AlliesMarquee({ label, logos }: AlliesMarqueeProps) {
+/** v1. The row repeats and slides. Groups keep their own air. */
+export function AlliesV1({ label, logos }: AlliesProps) {
   return (
     <section aria-label={label} className="allies-band overflow-hidden py-8">
       <p className="text-center text-micro uppercase tracking-wider text-ink-secondary dark:text-navy">
