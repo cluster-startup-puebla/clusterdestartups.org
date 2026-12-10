@@ -227,10 +227,7 @@ export const founders: readonly Founder[] = [
       es: "Ingeniero en Negocios y Tecnologías de la Información por el Tec de Monterrey, campus Puebla, y estudiante de la Maestría en Dirección y Finanzas en la UPAEP. Preside y fundó el Clúster de Startups e Innovación; viene de una empresa familiar de artes gráficas con más de 70 años en Puebla.",
       en: "He holds a degree in Business and Information Technology Engineering from Tecnológico de Monterrey, Puebla campus, and is studying a master's in Management and Finance at UPAEP. He chairs and founded the Startup and Innovation Cluster, and comes from a family graphic-arts company with more than 70 years in Puebla.",
     },
-    alsoAt: [
-      { companySlug: "karggu", role: "Cofundador y CTO" },
-      { companySlug: "rocka", role: "Cofundador y CTO" },
-    ],
+    alsoAt: [{ companySlug: "karggu", role: "Cofundador y CTO" }],
     alumnusOf: [{ universitySlug: "tec-de-monterrey", campus: CAMPUS_PUEBLA }],
   },
   {
