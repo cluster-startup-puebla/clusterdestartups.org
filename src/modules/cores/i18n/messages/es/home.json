@@ -13,6 +13,18 @@
       "nextLabel": "Siguiente foto",
       "slideLabel": "Foto {current} de {total}",
       "slides": {
+        "disruptors": {
+          "alt": "Escenario de DISRUPTORS Human Intelligence el 28 de noviembre de 2026 en el Auditorio Domenico Zipoli, con el lema Quienes lo hacen posible",
+          "caption": "Yamil en la mesa de DISRUPTORS"
+        },
+        "pueblaXPuebla": {
+          "alt": "Participantes en el arranque de Puebla x Puebla, el 18 de noviembre de 2026 en el Hotel Quinta Real",
+          "caption": "114 personas en Puebla x Puebla"
+        },
+        "hackaton": {
+          "alt": "Kickoff del Hackatón México en Workósfera, Puebla, el 14 de noviembre de 2026",
+          "caption": "Kickoff del Hackatón México"
+        },
         "cafe": {
           "alt": "Comunidad con laptops en Cafe Cursor Puebla, bajo un techo de palma",
           "caption": "51 personas construyendo con IA"
