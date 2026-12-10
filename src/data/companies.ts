@@ -44,6 +44,7 @@ export const STARTUP_INDUSTRIES = {
   healthtech: { es: "Healthtech", en: "Healthtech" },
   hrtech: { es: "HR Tech", en: "HR Tech" },
   industry40: { es: "Industria 4.0", en: "Industry 4.0" },
+  legaltech: { es: "Legaltech", en: "Legaltech" },
   logistics: { es: "Logística", en: "Logistics" },
   mobility: { es: "Movilidad", en: "Mobility" },
   proptech: { es: "Proptech", en: "Proptech" },
@@ -155,6 +156,60 @@ const TEC_PUEBLA = {
 };
 
 export const companies: readonly Company[] = [
+  {
+    slug: 'casecore',
+    verified: true,
+    name: 'CaseCore',
+    logo: '/empresas/casecore.webp',
+    logoInk: true,
+    shortDescription: {
+      es: 'Sistema para despachos jurídicos: plan procesal, plazos y cotización fundamentados en la ley mexicana.',
+      en: 'System for law firms: a procedural plan, deadlines and a quote grounded in Mexican law.'
+    },
+    industries: ['legaltech'],
+    problem: {
+      es: 'El despacho prepara cada caso con hojas de cálculo, plantillas genéricas y la memoria del socio. Las plataformas globales están hechas para el derecho anglosajón, y las herramientas locales se quedan en CRM, facturación o documentos.',
+      en: 'The firm prepares each case with spreadsheets, generic templates and the partner memory. Global platforms are built for common law, and local tools stop at CRM, billing or documents.'
+    },
+    solution: {
+      es: 'CaseCore, desarrollado por Grupo SLOV, deja en la ficha del caso el plan procesal, los plazos en días hábiles con el calendario del tribunal y una cotización desglosada. El abogado revisa y firma. Durante el beta no se cobra.',
+      en: 'CaseCore, built by Grupo SLOV, puts the procedural plan, the deadlines in business days using the court calendar, and an itemized quote on the case file. The lawyer reviews and signs. The beta is free of charge.'
+    },
+    catalog: [
+      {
+        name: { es: 'Plan procesal y plazos', en: 'Procedural plan and deadlines' },
+        description: {
+          es: 'La vía, lo que sigue y cada término en días hábiles. Los plazos se sugieren y entran a la agenda cuando el abogado los agrega. El aviso llega por correo, con el fundamento y el documento que hay que presentar.',
+          en: 'The path, what comes next and each deadline in business days. Deadlines are suggested and enter the calendar when the lawyer adds them. The notice arrives by email, with the legal basis and the document to file.'
+        }
+      },
+      {
+        name: { es: 'Cotización', en: 'Quote' },
+        description: {
+          es: 'El precio sale de la materia, la complejidad, el riesgo procesal y el perfil del cliente, sin bajar del arancel donde la ley lo fija. Honorarios y gastos van por separado, en la hoja membretada del despacho.',
+          en: 'The price comes from the subject matter, the complexity, the procedural risk and the client profile, and it does not go below the fee schedule where the law sets one. Fees and expenses are listed separately, on the firm letterhead.'
+        }
+      },
+      {
+        name: { es: 'Vault y documentos', en: 'Vault and documents' },
+        description: {
+          es: 'Los escritos del despacho, anonimizados, sirven de ejemplo al redactar. El borrador sale en Word, marcado como borrador, para que el abogado revise cada cita y firme. Esos documentos no se usan para entrenar modelos de inteligencia artificial.',
+          en: 'The firm filings, anonymized, are the example when drafting. The draft comes out in Word, marked as a draft, so the lawyer can check each citation and sign. Those documents are not used to train artificial intelligence models.'
+        }
+      },
+      {
+        name: { es: 'Suscripción', en: 'Subscription' },
+        description: {
+          es: 'Durante el beta no se cobra. Los planes publicados, para cuando empiece el cobro, son Litigation a $1,499 MXN al mes más IVA y Chambers a $3,999 MXN al mes más IVA. El despacho grande va a medida. Avisan 30 días antes y no cobran sin aceptación.',
+          en: 'The beta is free of charge. The published plans, for when billing starts, are Litigation at $1,499 MXN a month plus tax and Chambers at $3,999 MXN a month plus tax. A large firm is quoted separately. They give 30 days notice and do not charge without acceptance.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://casecore.work/',
+      email: 'hola@casecore.work'
+    }
+  },
   {
     slug: 'celunova',
     verified: false,
@@ -1596,6 +1651,69 @@ export const companies: readonly Company[] = [
       website: 'https://plataformaluca.com/',
       email: 'contacto@plataformaluca.com',
       phone: '+52 221 416 9232'
+    }
+  },
+  {
+    slug: 'quetzalli-ia',
+    verified: true,
+    name: 'Quetzalli IA',
+    logo: '/empresas/quetzalli-ia.webp',
+    logoInk: true,
+    region: {
+      es: 'Puebla, México',
+      en: 'Puebla, Mexico'
+    },
+    location: {
+      address: 'Calle 10 Sur 533, Colonia Independencia Caleras, Puebla, 72100',
+      lat: 19.0985236,
+      lng: -98.225128,
+    },
+    shortDescription: {
+      es: 'Entorno de trabajo legal para abogados en México: el asunto, los escritos y los plazos en un solo lugar.',
+      en: 'Legal workspace for lawyers in Mexico: the matter, the filings and the deadlines in one place.'
+    },
+    industries: ['legaltech'],
+    problem: {
+      es: 'El abogado enfrenta más información de la que puede leer, plazos cortos y clientes que esperan un trabajo eficiente y transparente.',
+      en: 'The lawyer faces more information than they can read, short deadlines and clients who expect efficient, transparent work.'
+    },
+    solution: {
+      es: 'Quetzalli IA, de Bondar Solutions, ordena cada asunto con su cliente, sus documentos, su agenda y sus honorarios. Redacta el escrito con los datos del expediente y el abogado lo revisa antes de que salga. Si se publica un acuerdo en un expediente judicial, avisa y el plazo se agenda en un clic.',
+      en: 'Quetzalli IA, by Bondar Solutions, keeps each matter with its client, documents, calendar and fees. It drafts the filing from the case file and the lawyer reviews it before it goes out. When a court order is published on a judicial file, it sends a notice and the deadline can be scheduled in one click.'
+    },
+    catalog: [
+      {
+        name: { es: 'Asuntos y escritos', en: 'Matters and filings' },
+        description: {
+          es: 'Cliente, partes, documentos, investigaciones, agenda, honorarios y bitácora quedan en el asunto. El cliente puede consultarlo en su portal. Demandas, promociones y contratos salen en un editor, y cualquier cambio se confirma antes de salir.',
+          en: 'Client, parties, documents, research, calendar, fees and the log stay on the matter. The client can open it from their portal. Lawsuits, motions and contracts come out in an editor, and any change is confirmed before it goes out.'
+        }
+      },
+      {
+        name: { es: 'Alertas de expedientes', en: 'Case alerts' },
+        description: {
+          es: 'Cuando se publica un acuerdo en un expediente judicial, el aviso llega para leerlo ahí mismo. Si corre un plazo, se agenda en un clic.',
+          en: 'When a court order is published on a judicial file, the notice arrives so it can be read right there. If a deadline starts running, it can be scheduled in one click.'
+        }
+      },
+      {
+        name: { es: 'Conector MCP', en: 'MCP connector' },
+        description: {
+          es: 'Claude, ChatGPT, Grok y otros asistentes consultan el servidor de Quetzalli y reciben la información del producto, con fuente. En el plan Premium son 200 consultas al mes. En el Básico no está.',
+          en: 'Claude, ChatGPT, Grok and other assistants query the Quetzalli server and receive the product information, with a source. The Premium plan includes 200 queries a month. It is not on the Basic plan.'
+        }
+      },
+      {
+        name: { es: 'Planes', en: 'Plans' },
+        description: {
+          es: 'La comparativa lista un plan Estudiantil. El Básico cuesta $2,160 MXN al año y el Premium $4,320 MXN al año. El Empresarial, para despachos y organizaciones, es a medida. La base incluye legislación federal, la de las 32 entidades y tesis.',
+          en: 'The comparison lists a Student plan. Basic is $2,160 MXN a year and Premium is $4,320 MXN a year. Enterprise, for firms and organizations, is quoted separately. The database includes federal legislation, the legislation of all 32 states and court theses.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://quetzalliia.com/',
+      email: 'contacto@bondarsolutions.com'
     }
   },
   {
