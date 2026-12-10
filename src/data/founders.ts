@@ -155,6 +155,7 @@ export const founders: readonly Founder[] = [
     name: "Sergio Juárez",
     role: "CEO",
     companySlug: "safe-mobility",
+    photo: "/fundadores/sergio-juarez.webp",
     linkedin: "https://www.linkedin.com/in/sergio-ignacio-juarez-martinez-91b62a",
     bio: {
       es: "Cofundador y CEO de SAFE Mobility, transporte especializado para personas con movilidad limitada. Egresado de la UDLAP.",
