@@ -473,7 +473,7 @@ export const companies: readonly Company[] = [
   },
   {
     slug: 'fifty-fifty-card',
-    verified: false,
+    verified: true,
     name: 'Fifty Fifty Card',
     logo: '/empresas/fifty-fifty-card.webp',
     logoInk: true,
@@ -498,8 +498,8 @@ export const companies: readonly Company[] = [
       {
         name: { es: 'Membresía', en: 'Membership' },
         description: {
-          es: 'La primera reservación es gratis, sin membresía, y la página también anuncia el primer mes gratis. Después, el plan mensual cuesta $150 MXN al mes, IVA incluido, y se puede cancelar antes de que termine el periodo. Los términos contemplan además un plan anual y reservaciones ilimitadas.',
-          en: 'The first reservation is free, without a membership, and the page also advertises the first month free. After that, the monthly plan is $150 MXN a month, tax included, and it can be cancelled before the period ends. The terms also include an annual plan and unlimited reservations.'
+          es: 'La primera reservación es gratis, sin membresía. Después, el plan mensual cuesta $150 MXN al mes, IVA incluido, y se puede cancelar antes de que termine el periodo. Los términos contemplan además un plan anual y reservaciones ilimitadas.',
+          en: 'The first reservation is free, without a membership. After that, the monthly plan is $150 MXN a month, tax included, and it can be cancelled before the period ends. The terms also include an annual plan and unlimited reservations.'
         }
       },
       {
