@@ -9,6 +9,7 @@ const FOOTER_LINKS = [
   { key: "about", href: "/quienes-somos" },
   { key: "governance", href: "/gobernanza" },
   { key: "companies", href: "/empresas" },
+  { key: "apoyo", href: "/apoyo" },
   { key: "founders", href: "/fundadores" },
   { key: "universities", href: "/universidades" },
   { key: "blog", href: "/blog" },

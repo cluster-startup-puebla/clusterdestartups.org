@@ -69,6 +69,11 @@ export type Company = {
    * Una ficha de captación entra en `false` hasta que acepten la revisión.
    */
   verified: boolean;
+  /**
+   * `apoyo` pone una capacidad al servicio del ecosistema y no es una
+   * startup nativa digital. Sin este campo, la ficha es del padrón de startups.
+   */
+  kind?: "startup" | "apoyo";
   name: string;
   /**
    * Ruta del logo dentro de `public/`, p. ej. `/empresas/radek.webp`.
@@ -2261,9 +2266,197 @@ export const companies: readonly Company[] = [
       email: 'info@xiah.com.mx',
       phone: '+52 81 2608 5317'
     }
+  },
+  {
+    slug: 'supercool',
+    kind: 'apoyo',
+    verified: true,
+    name: 'Supercool',
+    logo: '/empresas/supercool.svg',
+    region: {
+      es: 'Puebla',
+      en: 'Puebla'
+    },
+    shortDescription: {
+      es: 'Conecta a un equipo con emprendedores, universidades y proveedores de tecnología para probar un piloto en Puebla.',
+      en: 'Connects a team with entrepreneurs, universities and technology providers to run a pilot in Puebla.'
+    },
+    problem: {
+      es: 'Una empresa o una institución conoce su operación y quiere explorar una oportunidad concreta. Para probarla hace falta juntar a quien vive el reto, a quien puede construir una respuesta y a quien aporta la tecnología.',
+      en: 'A company or an institution knows its operation and wants to explore a concrete opportunity. Testing it takes the people who live the challenge, the people who can build a response and the people who supply the technology, in the same room.'
+    },
+    solution: {
+      es: 'Supercool reúne a quienes conocen un problema de primera mano, a quienes pueden construir una respuesta y a quienes aportan tecnología. Con el equipo define el reto, arma un prototipo, lo prueba en un entorno real y deja por escrito si conviene implementarlo, ajustarlo o cerrar el proyecto.',
+      en: 'Supercool brings together the people who know a problem firsthand, the people who can build a response and the people who supply technology. With the team it defines the challenge, builds a prototype, tests it in a real setting and writes down whether to implement, adjust or close the project.'
+    },
+    catalog: [
+      {
+        name: { es: 'Descubrir', en: 'Discover' },
+        description: {
+          es: 'Ficha del reto y línea base acordada: el problema, las restricciones y quién lo vive de primera mano.',
+          en: 'A challenge brief and an agreed baseline: the problem, the constraints and who lives it firsthand.'
+        }
+      },
+      {
+        name: { es: 'Construir', en: 'Build' },
+        description: {
+          es: 'Prototipo y equipo de trabajo que responden a la pregunta planteada.',
+          en: 'A prototype and a working team that answer the question that was posed.'
+        }
+      },
+      {
+        name: { es: 'Probar', en: 'Test' },
+        description: {
+          es: 'Piloto en un entorno definido, observado con datos de campo.',
+          en: 'A pilot in a defined setting, watched with field data.'
+        }
+      },
+      {
+        name: { es: 'Decidir', en: 'Decide' },
+        description: {
+          es: 'Decisión documentada: implementar, ajustar o cerrar el proyecto.',
+          en: 'A documented decision: implement, adjust or close the project.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://www.supercool.center/',
+      email: 'info@supercool.center'
+    }
+  },
+  {
+    slug: 'inwow',
+    kind: 'apoyo',
+    verified: true,
+    name: 'Inwow',
+    logo: '/empresas/inwow.webp',
+    logoInk: true,
+    region: {
+      es: 'Puebla',
+      en: 'Puebla'
+    },
+    shortDescription: {
+      es: 'Diseña, fabrica e instala experiencias interactivas e inmersivas, del concepto a la puesta en marcha.',
+      en: 'Designs, builds and installs interactive and immersive experiences, from the concept through commissioning.'
+    },
+    solution: {
+      es: 'Inwow diseña, fabrica e instala proyectos de entretenimiento y experiencias interactivas e inmersivas. El encargo va de la idea al montaje: concepto, ingeniería, software, producción y puesta en marcha.',
+      en: 'Inwow designs, builds and installs entertainment projects and interactive, immersive experiences. The job runs from the idea to the install: concept, engineering, software, production and commissioning.'
+    },
+    catalog: [
+      { name: { es: 'Concepto', en: 'Concept' } },
+      { name: { es: 'Ingeniería', en: 'Engineering' } },
+      { name: { es: 'Software', en: 'Software' } },
+      { name: { es: 'Producción', en: 'Production' } },
+      { name: { es: 'Puesta en marcha', en: 'Commissioning' } }
+    ],
+    contact: {
+      website: 'https://inwowstudio.com/'
+    }
+  },
+  {
+    slug: 'happy',
+    kind: 'apoyo',
+    verified: true,
+    name: 'Happy Studio',
+    logo: '/empresas/happy.webp',
+    logoDark: true,
+    region: {
+      es: 'Puebla',
+      en: 'Puebla'
+    },
+    shortDescription: {
+      es: 'Agencia creativa de branding: estrategia, narrativa y experiencia de marca.',
+      en: 'Creative branding agency: strategy, narrative and brand experience.'
+    },
+    solution: {
+      es: 'Happy Studio diseña estrategias, narrativas y experiencias de marca. El trabajo incluye concepto de marca, consultoría y gestión, estrategia de comunicación y campaña, y experiencia de marca.',
+      en: 'Happy Studio designs brand strategies, narratives and experiences. The work includes brand concept, consulting and management, communication strategy and campaigns, and brand experience.'
+    },
+    catalog: [
+      { name: { es: 'Concepto de marca', en: 'Brand concept' } },
+      { name: { es: 'Consultoría y gestión de marca', en: 'Brand consulting and management' } },
+      { name: { es: 'Estrategia de comunicación y campaña', en: 'Communication strategy and campaign' } },
+      { name: { es: 'Experiencia y comportamiento de marca', en: 'Brand experience and behavior' } }
+    ],
+    contact: {
+      website: 'https://areyouhappy.mx/home-2/',
+      email: 'dime@areyouhappy.mx'
+    }
+  },
+  {
+    slug: 'productos-jumbo',
+    kind: 'apoyo',
+    verified: true,
+    name: 'Productos Jumbo',
+    logo: '/empresas/productos-jumbo.webp',
+    region: {
+      es: 'Puebla',
+      en: 'Puebla'
+    },
+    shortDescription: {
+      es: 'Diseña, fabrica e instala juegos infantiles, equipamiento deportivo y mobiliario urbano.',
+      en: 'Designs, builds and installs playgrounds, sports equipment and street furniture.'
+    },
+    problem: {
+      es: 'Un espacio público o privado se usa todos los días y necesita ser más seguro, activo e incluyente. Hace falta quien lo diseñe, lo fabrique y lo deje instalado.',
+      en: 'A public or private space is used every day and needs to be safer, more active and more inclusive. It takes someone to design it, build it and leave it installed.'
+    },
+    solution: {
+      es: 'Productos Jumbo diseña, fabrica e instala soluciones recreativas, deportivas y urbanas. El proyecto cubre el diseño, la planeación, la fabricación y la instalación.',
+      en: 'Productos Jumbo designs, builds and installs recreational, sports and urban solutions. A project covers design, planning, fabrication and installation.'
+    },
+    catalog: [
+      {
+        name: { es: 'Juegos infantiles', en: 'Playgrounds' },
+        description: {
+          es: 'Experiencias para el desarrollo físico, cognitivo y social de niñas y niños.',
+          en: 'Experiences for the physical, cognitive and social development of children.'
+        }
+      },
+      {
+        name: { es: 'Equipamiento deportivo y fitness', en: 'Sports and fitness equipment' },
+        description: {
+          es: 'Equipo para la actividad física en espacios públicos y privados.',
+          en: 'Equipment for physical activity in public and private spaces.'
+        }
+      },
+      {
+        name: { es: 'Mobiliario urbano', en: 'Street furniture' },
+        description: {
+          es: 'Elementos que mejoran el uso y la identidad del espacio.',
+          en: 'Pieces that improve how a space is used and how it reads.'
+        }
+      },
+      {
+        name: { es: 'Proyectos integrales', en: 'Full projects' },
+        description: {
+          es: 'Diseño, planeación, fabricación e instalación de parques y espacios.',
+          en: 'Design, planning, fabrication and installation of parks and spaces.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://www.productosjumbo.com/',
+      email: 'atencion@productosjumbo.com',
+      phone: '800 702 3636'
+    }
   }
 ];
 
 export function getCompany(slug: string): Company | undefined {
   return companies.find((company) => company.slug === slug || company.previousSlug === slug);
+}
+
+export function companyKind(company: Company): "startup" | "apoyo" {
+  return company.kind ?? "startup";
+}
+
+/** Ruta de la ficha. Las de apoyo no viven en el padrón de startups. */
+export function companyPath(company: Pick<Company, "slug" | "kind">): string {
+  return `${company.kind === "apoyo" ? "/apoyo" : "/empresas"}/${company.slug}`;
+}
+
+export function companiesByKind(kind: "startup" | "apoyo"): readonly Company[] {
+  return companies.filter((company) => companyKind(company) === kind);
 }

@@ -6,7 +6,7 @@ import { MapContainer, Marker, Popup, TileLayer, useMap, useMapEvents } from "re
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
 import { Link } from "@/modules/cores/i18n/src/config/routing";
-import type { Company } from "@/data/companies";
+import { companyPath, type Company } from "@/data/companies";
 
 const PUEBLA: [number, number] = [19.0438, -98.1982];
 /** Startups fuera de este radio (Monterrey, Playa del Carmen) no mueven el encuadre. */
@@ -208,7 +208,7 @@ function CompanyMarkers({ pins, dark }: { pins: readonly Pin[]; dark: boolean })
               icon={icons.get(pin.company.slug)}
             >
               <Popup>
-                <Link href={`/empresas/${pin.company.slug}`} className="text-link">
+                <Link href={companyPath(pin.company)} className="text-link">
                   {pin.company.name}
                 </Link>
                 {pin.company.location ? (
@@ -243,7 +243,7 @@ function CompanyMarkers({ pins, dark }: { pins: readonly Pin[]; dark: boolean })
           zIndexOffset={600}
         >
           <Popup>
-            <Link href={`/empresas/${pin.company.slug}`} className="text-link">
+            <Link href={companyPath(pin.company)} className="text-link">
               {pin.company.name}
             </Link>
             {pin.company.location ? (

@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import { Link } from "@/modules/cores/i18n/src/config/routing";
-import { companies } from "@/data/companies";
+import { companies, companyKind, companyPath } from "@/data/companies";
 import { CompanyLogo, SectionHeader } from "@/modules/shared/ui/src/components";
 
 interface CompaniesStripProps {
@@ -11,7 +11,9 @@ interface CompaniesStripProps {
 }
 
 export function CompaniesStrip({ eyebrow, title, description, linkLabel }: CompaniesStripProps) {
-  const listed = companies.filter((company) => company.verified && company.logo);
+  const listed = companies.filter(
+    (company) => companyKind(company) === "startup" && company.verified && company.logo,
+  );
   if (listed.length === 0) return null;
 
   return (
@@ -22,7 +24,7 @@ export function CompaniesStrip({ eyebrow, title, description, linkLabel }: Compa
           {listed.map((company) => (
             <li key={company.slug}>
               <Link
-                href={`/empresas/${company.slug}`}
+                href={companyPath(company)}
                 className="bg-elevated flex h-20 w-40 items-center justify-center rounded-md border border-line px-4"
               >
                 <CompanyLogo

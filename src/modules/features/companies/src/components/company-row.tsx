@@ -3,7 +3,7 @@
 import { Link } from "@/modules/cores/i18n/src/config/routing";
 import { useTranslations } from "next-intl";
 import { Badge, CompanyLogo, VerifiedMark } from "@/modules/shared/ui/src/components";
-import { localize, STARTUP_INDUSTRIES, type Company } from "@/data/companies";
+import { companyPath, localize, STARTUP_INDUSTRIES, type Company } from "@/data/companies";
 
 interface CompanyRowProps {
   company: Company;
@@ -30,7 +30,7 @@ export function CompanyRow({ company, locale, labels }: CompanyRowProps) {
 
   return (
     <Link
-      href={`/empresas/${company.slug}`}
+      href={companyPath(company)}
       className="group flex items-center gap-4 rounded-md px-4 py-3 transition-colors hover:bg-surface-subtle"
     >
       <CompanyLogo

@@ -53,5 +53,12 @@
       "community": "In the community",
       "readNote": "Read the note"
     }
+  },
+  "Apoyo": {
+    "metaTitle": "Support companies",
+    "metaDescription": "Companies that put a capability at the service of the cluster ecosystem: brand, experience and production.",
+    "title": "Support companies",
+    "subtitle": "They put a capability at the service of the ecosystem. They are not digital-native startups.",
+    "count": "{count} in support"
   }
 }

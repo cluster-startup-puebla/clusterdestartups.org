@@ -7,7 +7,7 @@ import { routing } from "@/modules/cores/i18n/src/config/routing";
 import { buildMetadata } from "@/modules/cores/site/src/services/page-metadata";
 import { SITE_URL } from "@/modules/cores/site/src/config/site";
 import { Badge, CompanyLogo, VerifiedMark } from "@/modules/shared/ui/src/components";
-import { companies, getCompany, localize, STARTUP_INDUSTRIES, type Company } from "@/data/companies";
+import { companies, companyKind, companyPath, getCompany, localize, STARTUP_INDUSTRIES, type Company } from "@/data/companies";
 import { founderRoleAt, getFoundersByCompany } from "@/data/founders";
 import { FounderAvatar } from "@/modules/features/founders/src";
 import { listPosts } from "@/modules/features/blog/src/services/markdown";
@@ -16,7 +16,7 @@ import { withClusterUtm } from "@/lib/utm";
 
 export function generateStaticParams() {
   return routing.locales.flatMap((locale) =>
-    companies.flatMap((company) => {
+    companies.filter((company) => companyKind(company) === "startup").flatMap((company) => {
       const slugs = company.previousSlug ? [company.slug, company.previousSlug] : [company.slug];
       return slugs.map((slug) => ({ locale, slug }));
     }),
@@ -34,7 +34,7 @@ export async function generateMetadata({
 
   return buildMetadata({
     locale,
-    route: `/empresas/${company.slug}`,
+    route: companyPath(company),
     title: company.name,
     description: company.solution
       ? localize(company.solution, locale)
@@ -45,7 +45,7 @@ export async function generateMetadata({
 
 type ContactKey = "website" | "demo" | "email" | "phone";
 
-async function CompanyDetail({
+export async function CompanyDetail({
   company,
   locale,
   formerUrl,
@@ -106,14 +106,14 @@ async function CompanyDetail({
 
   return (
     <article className="container-site py-16 lg:py-24">
-      <Link href="/empresas" className="text-small text-link">
+      <Link href={companyKind(company) === "apoyo" ? "/apoyo" : "/empresas"} className="text-small text-link">
         ← {t("backToList")}
       </Link>
 
       {formerUrl && (
         <div className="mt-8 flex flex-col gap-3 rounded-md border border-line bg-surface-subtle px-4 py-4 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-body text-ink">{t("formerNotice")}</p>
-          <Link href={`/empresas/${company.slug}`} className="btn btn-primary shrink-0">
+          <Link href={companyPath(company)} className="btn btn-primary shrink-0">
             {t("formerNoticeLink")}
           </Link>
         </div>
@@ -152,7 +152,9 @@ async function CompanyDetail({
             { key: "problem", value: company.problem },
             { key: "solution", value: company.solution },
           ] as const
-        ).map(({ key, value }) => (
+        )
+          .filter(({ value }) => value || !company.verified)
+          .map(({ key, value }) => (
           <div key={key} className="card p-6">
             <dt className="text-micro uppercase tracking-wider text-ink-muted">
               {t(`detail.${key}`)}
@@ -323,7 +325,7 @@ export default async function CompanyDetailPage({
   const { locale, slug } = await params;
   setRequestLocale(locale);
   const company = getCompany(slug);
-  if (!company) notFound();
+  if (!company || companyKind(company) === "apoyo") notFound();
 
   return <CompanyDetail company={company} locale={locale} formerUrl={slug === company.previousSlug} />;
 }

@@ -1,4 +1,4 @@
-import { companies, getCompany } from "@/data/companies";
+import { companies, companyPath, getCompany } from "@/data/companies";
 import { founderCompany, founders, type Founder } from "@/data/founders";
 import { getCompaniesByUniversity, universities } from "@/data/universities";
 import { routing } from "@/modules/cores/i18n/src/config/routing";
@@ -65,6 +65,13 @@ const PAGES: { path: string; es: string; en: string; aboutEs: string; aboutEn: s
     en: "Companies",
     aboutEs: "Directorio de startups del clúster en Puebla.",
     aboutEn: "Directory of startups in the Puebla cluster.",
+  },
+  {
+    path: "/apoyo",
+    es: "Empresas de apoyo",
+    en: "Support companies",
+    aboutEs: "Empresas que ponen una capacidad al servicio del ecosistema y no son startups nativas digitales.",
+    aboutEn: "Companies that put a capability at the service of the ecosystem and are not digital-native startups.",
   },
   {
     path: "/fundadores",
@@ -145,7 +152,7 @@ function link(label: string, href: string, about?: string) {
 
 function companyBlurb(company: (typeof companies)[number]) {
   const summary = sentence(company.shortDescription?.es ?? company.solution?.es ?? "");
-  const english = localeUrl("en", `/empresas/${company.slug}`);
+  const english = localeUrl("en", companyPath(company));
   return [summary, `Inglés: ${english}`].filter(Boolean).join(". ");
 }
 
@@ -174,7 +181,7 @@ export function GET() {
   const englishPages = PAGES.map((page) => link(page.en, localeUrl("en", page.path), page.aboutEn));
 
   const companyLinks = companies.map((company) =>
-    link(company.name, localeUrl("es", `/empresas/${company.slug}`), companyBlurb(company)),
+    link(company.name, localeUrl("es", companyPath(company)), companyBlurb(company)),
   );
 
   const notes = listPosts(routing.defaultLocale).map((post) =>

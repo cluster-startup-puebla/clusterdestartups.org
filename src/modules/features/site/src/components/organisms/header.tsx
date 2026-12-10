@@ -30,6 +30,7 @@ const NAV: NavEntry[] = [
     key: "companies",
     items: [
       { key: "startups", href: "/empresas" },
+      { key: "apoyo", href: "/apoyo" },
       { key: "founders", href: "/fundadores" },
       { key: "universities", href: "/universidades" },
     ],

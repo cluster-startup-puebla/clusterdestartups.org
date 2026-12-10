@@ -7,7 +7,7 @@ import { getFounder } from "@/data/founders";
 import { getPost, getPostSlugs, listPosts, CATEGORIES } from "@/modules/features/blog/src/services/markdown";
 import { RelatedNotes } from "@/modules/features/blog/src/components/related-notes";
 import { LinkedCompanies } from "@/modules/features/blog/src/components/linked-companies";
-import { getCompany, localize } from "@/data/companies";
+import { companyPath, getCompany, localize } from "@/data/companies";
 import { ORGANIZATION_ID, SITE_URL, WEBSITE_ID } from "@/modules/cores/site/src/config/site";
 import { RegisterStartupCta } from "@/modules/features/pages/src/sections/shared/register-startup-cta";
 import { shareImageFor } from "@/modules/features/blog/src/services/share-image";
@@ -89,6 +89,7 @@ export default async function BlogPostPage({
       logoDark: company.logoDark,
       logoInk: company.logoInk,
       verified: company.verified,
+      href: companyPath(company),
     }));
 
   const isPress = post.category === CATEGORIES.press;
@@ -131,7 +132,7 @@ export default async function BlogPostPage({
           mentions: linkedCompanies.map((company) => ({
             "@type": "Organization",
             name: company.name,
-            url: `${SITE_URL}/${locale}/empresas/${company.slug}/`,
+            url: `${SITE_URL}/${locale}${company.href}/`,
           })),
         }
       : {}),

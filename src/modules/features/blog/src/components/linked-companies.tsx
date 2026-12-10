@@ -9,6 +9,7 @@ export interface LinkedCompany {
   logoDark?: boolean;
   logoInk?: boolean;
   verified?: boolean;
+  href: string;
 }
 
 interface LinkedCompaniesProps {
@@ -27,7 +28,7 @@ export function LinkedCompanies({ companies, label, viewLabel }: LinkedCompanies
         {companies.map((company) => (
           <li key={company.slug}>
             <Link
-              href={`/empresas/${company.slug}`}
+              href={company.href}
               className="card group flex items-center gap-4 p-4 transition hover:border-accent"
             >
               <CompanyLogo

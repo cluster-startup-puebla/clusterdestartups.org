@@ -103,6 +103,13 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
             ],
           },
           { src: "/aliados/logo-ammje.png", alt: t("allies.ammje"), frame: "h-12 w-auto sm:h-14" },
+          {
+            roomy: true,
+            logos: [
+              { src: "/aliados/logo-jumbo.png", alt: t("allies.jumbo"), frame: "h-20 w-auto sm:h-24" },
+              { src: "/aliados/logo-inwow.png", alt: t("allies.inwow"), frame: "h-12 w-auto sm:h-14" },
+            ],
+          },
         ]}
       />
       <Activity

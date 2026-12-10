@@ -53,5 +53,12 @@
       "community": "En la comunidad",
       "readNote": "Leer la nota"
     }
+  },
+  "Apoyo": {
+    "metaTitle": "Empresas de apoyo",
+    "metaDescription": "Empresas que ponen una capacidad al servicio del ecosistema del clúster: marca, experiencia y producción.",
+    "title": "Empresas de apoyo",
+    "subtitle": "Ponen una capacidad al servicio del ecosistema. No son startups nativas digitales.",
+    "count": "{count} en apoyo"
   }
 }

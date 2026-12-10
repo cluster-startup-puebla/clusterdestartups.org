@@ -6,7 +6,7 @@ import { Link } from "@/modules/cores/i18n/src/config/routing";
 import { routing } from "@/modules/cores/i18n/src/config/routing";
 import { buildMetadata } from "@/modules/cores/site/src/services/page-metadata";
 import { Badge, CompanyLogo, VerifiedMark } from "@/modules/shared/ui/src/components";
-import { getCompany, localize, STARTUP_INDUSTRIES } from "@/data/companies";
+import { companyPath, getCompany, localize, STARTUP_INDUSTRIES } from "@/data/companies";
 import {
   founderCompany,
   founders,
@@ -59,7 +59,7 @@ function CompanyRefRow({ places }: { places: readonly FounderCompanyRef[] }) {
       {listed.map(({ company, role }) => (
         <li key={company.slug}>
           <Link
-            href={`/empresas/${company.slug}`}
+            href={companyPath(company)}
             className="group flex items-center gap-4"
           >
             <CompanyLogo
@@ -291,7 +291,7 @@ async function FounderProfile({ founder, locale }: { founder: Founder; locale: s
                   </div>
                 )}
               </dl>
-              <Link href={`/empresas/${company.slug}`} className="mt-5 inline-flex items-center gap-1 text-small text-link">
+              <Link href={companyPath(company)} className="mt-5 inline-flex items-center gap-1 text-small text-link">
                 {t("viewCompany")}
                 <ChevronRight size={14} strokeWidth={2} aria-hidden="true" />
               </Link>

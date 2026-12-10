@@ -5,7 +5,7 @@ import { Link } from "@/modules/cores/i18n/src/config/routing";
 import { routing } from "@/modules/cores/i18n/src/config/routing";
 import { buildMetadata } from "@/modules/cores/site/src/services/page-metadata";
 import { CompanyLogo, VerifiedMark } from "@/modules/shared/ui/src/components";
-import { localize, type Company } from "@/data/companies";
+import { companyPath, localize, type Company } from "@/data/companies";
 import { founderCompany, founderRoleAt, type Founder } from "@/data/founders";
 import { FounderAvatar } from "@/modules/features/founders/src";
 import {
@@ -44,7 +44,7 @@ export async function generateMetadata({
 function CompanyCell({ company }: { company: Company }) {
   return (
     <li className="min-w-0">
-      <Link href={`/empresas/${company.slug}`} className="group flex h-full flex-col items-center gap-2 rounded-md px-2 py-3 text-center">
+      <Link href={companyPath(company)} className="group flex h-full flex-col items-center gap-2 rounded-md px-2 py-3 text-center">
         <CompanyLogo
           name={company.name}
           logo={company.logo}

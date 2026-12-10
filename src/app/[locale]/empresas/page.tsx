@@ -5,7 +5,7 @@ import { routing } from "@/modules/cores/i18n/src/config/routing";
 import { buildMetadata } from "@/modules/cores/site/src/services/page-metadata";
 import { NodeField } from "@/modules/shared/ui/src/components";
 import { CompanyDirectory } from "@/modules/features/companies/src";
-import { companies } from "@/data/companies";
+import { companiesByKind } from "@/data/companies";
 import { RegisterStartupCta } from "@/modules/features/pages/src/sections/shared/register-startup-cta";
 
 export function generateStaticParams() {
@@ -30,6 +30,7 @@ export async function generateMetadata({
 export default async function CompaniesPage({ params }: PageProps<"/[locale]/empresas">) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const listed = companiesByKind("startup");
   const t = await getTranslations({ locale, namespace: "Companies" });
   const register = await getTranslations({ locale, namespace: "RegisterStartup" });
 
@@ -51,14 +52,14 @@ export default async function CompaniesPage({ params }: PageProps<"/[locale]/emp
         <header className="max-w-2xl">
           <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
             <h1 className="text-h1 font-display text-ink">{t("title")}</h1>
-            <p className="text-small text-ink-muted">{t("count", { count: companies.length })}</p>
+            <p className="text-small text-ink-muted">{t("count", { count: listed.length })}</p>
           </div>
           <p className="text-body-lg mt-4 text-ink-secondary">{t("subtitle")}</p>
         </header>
 
         <div className="mt-12">
           <Suspense>
-            <CompanyDirectory companies={companies} locale={locale} labels={labels} />
+            <CompanyDirectory companies={listed} locale={locale} labels={labels} />
           </Suspense>
         </div>
       </div>

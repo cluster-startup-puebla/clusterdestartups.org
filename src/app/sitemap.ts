@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import fs from "node:fs";
 import path from "node:path";
-import { companies } from "@/data/companies";
+import { companies, companyPath } from "@/data/companies";
 import { committees } from "@/data/committees";
 import { founders } from "@/data/founders";
 import { universities } from "@/data/universities";
@@ -16,6 +16,7 @@ const ROUTES = [
   { path: "/quienes-somos", file: "src/app/[locale]/quienes-somos/page.tsx", priority: 0.9, frequency: "monthly" as const },
   { path: "/gobernanza", file: "src/app/[locale]/gobernanza/page.tsx", priority: 0.8, frequency: "monthly" as const },
   { path: "/empresas", file: "src/app/[locale]/empresas/page.tsx", priority: 0.9, frequency: "weekly" as const },
+  { path: "/apoyo", file: "src/app/[locale]/apoyo/page.tsx", priority: 0.8, frequency: "weekly" as const },
   { path: "/fundadores", file: "src/app/[locale]/fundadores/page.tsx", priority: 0.8, frequency: "weekly" as const },
   { path: "/universidades", file: "src/app/[locale]/universidades/page.tsx", priority: 0.7, frequency: "monthly" as const },
   { path: "/hub", file: "src/app/[locale]/hub/page.tsx", priority: 0.8, frequency: "monthly" as const },
@@ -62,7 +63,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
 
     for (const company of companies) {
-      const pathName = `/empresas/${company.slug}`;
+      const pathName = companyPath(company);
       entries.push({
         url: localeUrl(locale, pathName),
         lastModified: COMPANIES_MODIFIED,
