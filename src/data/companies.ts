@@ -51,6 +51,7 @@ export const STARTUP_INDUSTRIES = {
   software: { es: "Software", en: "Software" },
   sportstech: { es: "Sportstech", en: "Sportstech" },
   taxtech: { es: "Taxtech", en: "Taxtech" },
+  traveltech: { es: "Traveltech", en: "Traveltech" },
 } as const satisfies Record<string, LocalizedText>;
 
 export type StartupIndustry = keyof typeof STARTUP_INDUSTRIES;
@@ -1060,6 +1061,63 @@ export const companies: readonly Company[] = [
       website: 'https://kigo.pro/',
       email: 'ventas@kigo.pro',
       phone: '+52 222 790 0170'
+    }
+  },
+  {
+    slug: 'komuni',
+    verified: true,
+    name: 'Komuni',
+    logo: '/empresas/komuni.webp',
+    logoDark: true,
+    shortDescription: {
+      es: 'Traveltech de turismo rural y comunitario: marketplace de experiencias, comercialización y marketing, y una academia para profesionalizar al prestador.',
+      en: 'Rural and community tourism traveltech: an experiences marketplace, commercialization and marketing, and an academy to professionalize the provider.'
+    },
+    industries: ['traveltech'],
+    problem: {
+      es: 'Los negocios de turismo rural dependen del boca a boca. El propio sitio señala que hoy más del 60% de las reservas turísticas se hacen en línea, y que un negocio sin presencia digital pierde clientes cada día. Las experiencias ya existen; lo que falta es visibilidad, herramientas digitales y un canal de venta.',
+      en: 'Rural tourism businesses depend on word of mouth. The site itself says that today more than 60% of tourist bookings are made online, and that a business with no digital presence loses customers every day. The experiences already exist; what is missing is visibility, digital tools, and a sales channel.'
+    },
+    solution: {
+      es: 'Komuni conecta viajeros con comunidades, guías y proyectos de naturaleza, cultura y aventura, y acompaña a ejidos, pymes y emprendedores rurales con tres piezas: el marketplace, la comercialización y el marketing, y la academia. La fundaron Aline Noyola de la Llave y Pep Albalat. Nació en Barcelona a partir de una investigación doctoral y hoy opera desde México. En su sitio aparecen el Premio u-GOB 2025 a la Innovación Pública, los XX Premios Emprendedores del CETT y el Premio a la Excelencia Turística Miguel Alemán.',
+      en: 'Komuni connects travelers with communities, guides, and nature, culture, and adventure projects, and supports ejidos, small businesses, and rural entrepreneurs with three pieces: the marketplace, commercialization and marketing, and the academy. Aline Noyola de la Llave and Pep Albalat founded it. It started in Barcelona from doctoral research and now operates from Mexico. Its site lists the 2025 u-GOB Public Innovation Award, the 20th CETT Entrepreneur Awards, and the Miguel Alemán Tourism Excellence Award.'
+    },
+    catalog: [
+      {
+        name: {
+          es: 'Marketplace',
+          en: 'Marketplace'
+        },
+        description: {
+          es: 'Venta de experiencias, alojamientos y servicios en komuni.mx. El plan gratuito ya incluye aparecer en la plataforma. Entre los destinos publicados están Teotihuacán, Hidalgo, Michoacán, Ciudad de México, Quintana Roo, Yucatán, Puebla, Oaxaca y Baja California Sur.',
+          en: 'Sale of experiences, lodging, and services on komuni.mx. The free plan already includes a listing on the platform. Published destinations include Teotihuacan, Hidalgo, Michoacán, Mexico City, Quintana Roo, Yucatán, Puebla, Oaxaca, and Baja California Sur.'
+        }
+      },
+      {
+        name: {
+          es: 'Comercialización y marketing',
+          en: 'Commercialization and marketing'
+        },
+        description: {
+          es: 'Marketing digital para el prestador: redes, campañas en Meta y Google, foto y video, y respuesta a mensajes y reseñas. El plan publicado arranca en $2,500 MXN al mes, se puede cancelar cuando quieran y no tiene permanencia. El plan gratuito no incluye estas piezas.',
+          en: 'Digital marketing for the provider: social networks, Meta and Google campaigns, photo and video, and replies to messages and reviews. The published plan starts at $2,500 MXN a month, can be cancelled at any time, and has no minimum term. The free plan does not include these pieces.'
+        }
+      },
+      {
+        name: {
+          es: 'Academia',
+          en: 'Academy'
+        },
+        description: {
+          es: 'Academia virtual de turismo y capacitaciones para profesionalizar el negocio, el marketing y la venta en línea. Viene incluida en el plan gratuito y en el de pago.',
+          en: 'A virtual tourism academy and training to professionalize the business, its marketing, and online sales. It is included in both the free plan and the paid plan.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://komuni.mx/',
+      email: 'info@komuni.mx',
+      phone: '+52 1 775 182 4160'
     }
   },
   {
