@@ -59,8 +59,12 @@ export function FilterSidebar({ sections, searchPlaceholder, labels }: FilterSid
   const searchValue = searchParams.get("q") ?? "";
   const [query, setQuery] = useState(searchValue);
 
+  // Sync from URL only when the input is not focused (back/forward navigation).
+  // While typing, the input is the source of truth — syncing here causes the
+  // async router.replace to overwrite keystrokes with a stale value.
+  const inputRef = useRef<HTMLInputElement>(null);
   useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect
+    if (document.activeElement === inputRef.current) return;
     setQuery(searchValue);
   }, [searchValue]);
 
@@ -206,6 +210,7 @@ export function FilterSidebar({ sections, searchPlaceholder, labels }: FilterSid
   return (
     <aside ref={asideRef} aria-label={labels.filters} className="w-full shrink-0 lg:w-64">
       <input
+        ref={inputRef}
         type="search"
         placeholder={searchPlaceholder}
         value={query}
