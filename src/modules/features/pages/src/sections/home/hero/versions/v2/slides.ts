@@ -1,5 +1,15 @@
 export const SLIDES = [
   {
+    id: "oxtron",
+    src: "/blog/oxtron-nasdaq.webp",
+    srcSet: "/blog/oxtron-nasdaq.webp 831w",
+    width: 831,
+    height: 831,
+    path: "/blog/oxtron-nasdaq-milestone-makers-2026/",
+    frame: "object-[center_35%]",
+    content: "hero-oxtron-nasdaq",
+  },
+  {
     id: "disruptors",
     src: "/prensa/prensa-disruptors-2026.webp",
     srcSet: "/prensa/prensa-disruptors-2026.webp 1280w",
@@ -18,15 +28,5 @@ export const SLIDES = [
     path: "/blog/arranque-puebla-x-puebla-2026/",
     frame: "object-[center_28%]",
     content: "hero-puebla-x-puebla",
-  },
-  {
-    id: "hackaton",
-    src: "/prensa/prensa-hackaton-mexico-puebla-2026.webp",
-    srcSet: "/prensa/prensa-hackaton-mexico-puebla-2026.webp 1024w",
-    width: 1024,
-    height: 685,
-    path: "/blog/hackaton-mexico-puebla-2026/",
-    frame: "object-[center_40%]",
-    content: "hero-hackaton-mexico",
   },
 ] as const;

@@ -13,6 +13,10 @@
       "nextLabel": "Next photo",
       "slideLabel": "Photo {current} of {total}",
       "slides": {
+        "oxtron": {
+          "alt": "Jazmín Salazar and Oxtron projected on the Nasdaq Tower in Times Square, New York",
+          "caption": "Oxtron on the Nasdaq Tower"
+        },
         "disruptors": {
           "alt": "The DISRUPTORS Human Intelligence stage on November 28, 2026, at the Domenico Zipoli Auditorium, under the line Quienes lo hacen posible",
           "caption": "Yamil on the DISRUPTORS panel"
@@ -20,10 +24,6 @@
         "pueblaXPuebla": {
           "alt": "Participants at the Puebla x Puebla launch on November 18, 2026, at the Hotel Quinta Real",
           "caption": "114 business owners at Puebla x Puebla"
-        },
-        "hackaton": {
-          "alt": "Hackatón México kickoff at Workósfera, Puebla, on November 14, 2026",
-          "caption": "Hackatón México kickoff"
         },
         "cafe": {
           "alt": "Community with laptops at Cafe Cursor Puebla, under a palm roof",
