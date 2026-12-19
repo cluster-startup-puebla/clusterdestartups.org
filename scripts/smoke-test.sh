@@ -34,12 +34,14 @@ else
 fi
 
 sitemap=$(curl -sS --compressed "$BASE/sitemap.xml")
-if printf '%s' "$sitemap" | grep -q 'posible-puebla-2026' && printf '%s' "$sitemap" | grep -q 'semana-mundial-espacio-puebla-2026'; then
+# Sin tuberia hacia grep -q: con pipefail, grep -q cierra el pipe y el
+# productor recibe SIGPIPE, lo que marcaria el chequeo como fallido.
+if grep -q 'posible-puebla-2026' <<<"$sitemap" && grep -q 'semana-mundial-espacio-puebla-2026' <<<"$sitemap"; then
   ok "sitemap includes posible-puebla-2026 and semana-mundial-espacio-puebla-2026"
 else
   bad "sitemap missing expected post slugs"
 fi
-if printf '%s' "$sitemap" | grep -q '<lastmod>'; then
+if grep -q '<lastmod>' <<<"$sitemap"; then
   ok "sitemap has lastmod"
 else
   bad "sitemap missing lastmod"
