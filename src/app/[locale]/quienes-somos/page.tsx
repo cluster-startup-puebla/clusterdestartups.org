@@ -47,7 +47,7 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/quienes
         eyebrow={t("originEyebrow")}
         title={t("originTitle")}
         description={t("originDescription")}
-        image={{ src: "/quienes-somos/gala-lanzamiento-jul2026.jpg", alt: t("originImageAlt"), ratio: "4 / 3" }}
+        image={{ src: "/quienes-somos/gala-lanzamiento-jul2026.webp", alt: t("originImageAlt"), ratio: "4 / 3" }}
         items={[
           {
             date: t("originItem1Date"),

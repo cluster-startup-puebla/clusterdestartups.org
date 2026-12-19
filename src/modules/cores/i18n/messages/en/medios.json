@@ -144,14 +144,14 @@
           "name": "Yamil Álvarez",
           "role": "President",
           "description": "Legal representative of the cluster. Responsible for institutional vision and strategic alliances.",
-          "image": "/gobernanza/yamil.png",
+          "image": "/gobernanza/yamil.webp",
           "imageAlt": "Yamil Álvarez, president of the cluster"
         },
         {
           "name": "Álvaro Castillo",
           "role": "Vice President",
           "description": "Coordinates the day-to-day operation of the ecosystem and the articulation between nodes, committees, and partners.",
-          "image": "/gobernanza/alvaro-castillo.png",
+          "image": "/gobernanza/alvaro-castillo.webp",
           "imageAlt": "Álvaro Castillo, vice president of the cluster"
         }
       ]

@@ -13,3 +13,4 @@ export { Steps } from "./molecules/steps";
 export { NodeField, type NodeFieldVariant } from "./atoms/node-field";
 export { CompanyLogo } from "./atoms/company-logo";
 export { Logo } from "./atoms/logo";
+export { PageSkeleton } from "./molecules/page-skeleton";

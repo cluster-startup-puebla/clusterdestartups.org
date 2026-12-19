@@ -85,13 +85,13 @@ export const committees: readonly Committee[] = [
       {
         name: "Oliver Sahlmann",
         roleKey: "vigilanciaOliverRole",
-        photo: "/gobernanza/oliver-sahlmann.png",
+        photo: "/gobernanza/oliver-sahlmann.webp",
         photoClassName: "object-top",
       },
       {
         name: "Héctor Gama",
         roleKey: "vigilanciaHectorRole",
-        photo: "/gobernanza/gobernanza-hector-gama.png",
+        photo: "/gobernanza/gobernanza-hector-gama.webp",
         photoClassName: "object-top",
       },
     ],

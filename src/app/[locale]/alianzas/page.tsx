@@ -82,7 +82,7 @@ export default async function AlliancesPage({ params }: PageProps<"/[locale]/ali
         partner={{
           name: t("plasticos"),
           relation: t("plasticosRelation"),
-          logo: { src: "/aliados/logo-cluster-plasticos.png", alt: t("logoPlasticosAlt") },
+          logo: { src: "/aliados/logo-cluster-plasticos.webp", alt: t("logoPlasticosAlt") },
         }}
       />
       <AlliancesCouncil
@@ -90,7 +90,7 @@ export default async function AlliancesPage({ params }: PageProps<"/[locale]/ali
         title={t("councilTitle")}
         description={t("councilDescription")}
         role={t("councilRole")}
-        image={{ src: "/alianzas/evento-sinergia-clusteres.jpg", alt: t("councilImageAlt") }}
+        image={{ src: "/alianzas/evento-sinergia-clusteres.webp", alt: t("councilImageAlt") }}
       />
     </main>
   );

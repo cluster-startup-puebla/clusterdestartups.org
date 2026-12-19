@@ -82,32 +82,32 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           {
             logos: [
               { src: "/aliados/logo-estado.svg", alt: t("allies.estado"), frame: "h-12 w-auto sm:h-14" },
-              { src: "/aliados/logo-sedetra.png", alt: t("allies.sedetra"), frame: "h-10 w-auto sm:h-11" },
-              { src: "/aliados/logo-cinco-de-mayo.png", alt: t("allies.cincoDeMayo"), frame: "h-12 w-auto sm:h-14" },
-              { src: "/aliados/logo-secihti.png", alt: t("allies.secihti"), frame: "h-14 w-auto sm:h-16" },
+              { src: "/aliados/logo-sedetra.webp", alt: t("allies.sedetra"), frame: "h-10 w-auto sm:h-11" },
+              { src: "/aliados/logo-cinco-de-mayo.webp", alt: t("allies.cincoDeMayo"), frame: "h-12 w-auto sm:h-14" },
+              { src: "/aliados/logo-secihti.webp", alt: t("allies.secihti"), frame: "h-14 w-auto sm:h-16" },
             ],
           },
           {
             logos: [
-              { src: "/aliados/logo-buap.png", alt: t("allies.buap"), frame: "h-10 w-auto sm:h-12" },
-              { src: "/aliados/logo-ditco-buap.png", alt: t("allies.ditco"), frame: "h-9 w-auto sm:h-10" },
-              { src: "/aliados/logo-incubadora-buap.png", alt: t("allies.incubadora"), frame: "h-10 w-auto sm:h-12" },
+              { src: "/aliados/logo-buap.webp", alt: t("allies.buap"), frame: "h-10 w-auto sm:h-12" },
+              { src: "/aliados/logo-ditco-buap.webp", alt: t("allies.ditco"), frame: "h-9 w-auto sm:h-10" },
+              { src: "/aliados/logo-incubadora-buap.webp", alt: t("allies.incubadora"), frame: "h-10 w-auto sm:h-12" },
             ],
           },
           {
             roomy: true,
             logos: [
-              { src: "/aliados/logo-cluster-agro.png", alt: t("allies.agro"), frame: "h-20 w-auto sm:h-24" },
-              { src: "/aliados/logo-cluster-plasticos.png", alt: t("allies.plasticos"), frame: "h-16 w-auto sm:h-20" },
-              { src: "/aliados/logo-cluster-energetico.png", alt: t("allies.energetico"), frame: "h-12 w-auto max-w-48 sm:h-14" },
+              { src: "/aliados/logo-cluster-agro.webp", alt: t("allies.agro"), frame: "h-20 w-auto sm:h-24" },
+              { src: "/aliados/logo-cluster-plasticos.webp", alt: t("allies.plasticos"), frame: "h-16 w-auto sm:h-20" },
+              { src: "/aliados/logo-cluster-energetico.webp", alt: t("allies.energetico"), frame: "h-12 w-auto max-w-48 sm:h-14" },
             ],
           },
-          { src: "/aliados/logo-ammje.png", alt: t("allies.ammje"), frame: "h-12 w-auto sm:h-14" },
+          { src: "/aliados/logo-ammje.webp", alt: t("allies.ammje"), frame: "h-12 w-auto sm:h-14" },
           {
             roomy: true,
             logos: [
-              { src: "/aliados/logo-jumbo.png", alt: t("allies.jumbo"), frame: "h-20 w-auto sm:h-24" },
-              { src: "/aliados/logo-inwow.png", alt: t("allies.inwow"), frame: "h-12 w-auto sm:h-14" },
+              { src: "/aliados/logo-jumbo.webp", alt: t("allies.jumbo"), frame: "h-20 w-auto sm:h-24" },
+              { src: "/aliados/logo-inwow.webp", alt: t("allies.inwow"), frame: "h-12 w-auto sm:h-14" },
             ],
           },
         ]}

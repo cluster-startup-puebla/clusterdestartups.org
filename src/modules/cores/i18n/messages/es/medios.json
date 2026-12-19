@@ -144,14 +144,14 @@
           "name": "Yamil Álvarez",
           "role": "Presidente",
           "description": "Representante legal del clúster. Responsable de la visión institucional y las alianzas estratégicas.",
-          "image": "/gobernanza/yamil.png",
+          "image": "/gobernanza/yamil.webp",
           "imageAlt": "Yamil Álvarez, presidente del clúster"
         },
         {
           "name": "Álvaro Castillo",
           "role": "Vicepresidente",
           "description": "Coordina la operación diaria del ecosistema y la articulación entre nodos, comités y aliados.",
-          "image": "/gobernanza/alvaro-castillo.png",
+          "image": "/gobernanza/alvaro-castillo.webp",
           "imageAlt": "Álvaro Castillo, vicepresidente del clúster"
         }
       ]
