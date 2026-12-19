@@ -13,6 +13,14 @@
       "nextLabel": "Next photo",
       "slideLabel": "Photo {current} of {total}",
       "slides": {
+        "xcompany": {
+          "alt": "The X-Company co-founders on the steps of GRAVITY, the Campus Founders space in Heilbronn, Germany",
+          "caption": "The X-Company in Germany"
+        },
+        "femia": {
+          "alt": "Official photo of the signing of the agreement between the State Government of Puebla and FEMIA",
+          "caption": "Puebla and FEMIA: an aerospace alliance"
+        },
         "oxtron": {
           "alt": "Jazmín Salazar and Oxtron projected on the Nasdaq Tower in Times Square, New York",
           "caption": "Oxtron on the Nasdaq Tower"
