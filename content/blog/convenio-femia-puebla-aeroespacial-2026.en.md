@@ -8,6 +8,9 @@ category: "sala-de-prensa"
 tags: ["CSI Puebla", "FEMIA", "aerospace industry", "SECIHTI", "SEDETRA", "Year of Space in the State of Puebla"]
 founders:
   - yamil-alvarez
+image:
+  src: "/prensa/prensa-convenio-femia-2026.webp"
+  alt: "Official photo of the signing of the agreement between the State Government of Puebla and FEMIA, with Yamil Álvarez among the attendees"
 ---
 
 On Tuesday, December 15, 2026, the State Government of Puebla, through the Secretariat of Science, Humanities, Technology and Innovation (**SECIHTI**) and the Secretariat of Economic Development and Labor (**SEDETRA**), signed a General Collaboration Agreement with the **Mexican Federation of the Aerospace Industry (FEMIA)**. The goal is for Puebla to become an aerospace design and engineering hub by 2030. [Yamil Álvarez](/en/fundadores/yamil-alvarez), president of the [Cluster of Startups and Innovation](/en/quienes-somos/), attended the signing.

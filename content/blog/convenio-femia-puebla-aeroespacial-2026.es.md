@@ -8,6 +8,9 @@ category: "sala-de-prensa"
 tags: ["CSI Puebla", "FEMIA", "industria aeroespacial", "SECIHTI", "SEDETRA", "Año del Espacio en el Estado de Puebla"]
 founders:
   - yamil-alvarez
+image:
+  src: "/prensa/prensa-convenio-femia-2026.webp"
+  alt: "Foto oficial de la firma del convenio entre el Gobierno del Estado de Puebla y la FEMIA, con Yamil Álvarez entre los asistentes"
 ---
 
 El martes 15 de diciembre de 2026, el Gobierno del Estado de Puebla, a través de la Secretaría de Ciencia, Humanidades, Tecnología e Innovación (**SECIHTI**) y la Secretaría de Desarrollo Económico y Trabajo (**SEDETRA**), firmó un Convenio General de Colaboración con la **Federación Mexicana de la Industria Aeroespacial (FEMIA)**. El objetivo es que Puebla sea un hub de diseño e ingeniería aeroespacial hacia 2030. [Yamil Álvarez](/es/fundadores/yamil-alvarez), presidente del [Clúster de Startups e Innovación](/es/quienes-somos/), asistió a la firma.
