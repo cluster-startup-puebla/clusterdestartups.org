@@ -16,9 +16,9 @@
       {
         "heading": "What we store on this site",
         "paragraphs": [
-          "The HTML of every page includes Google Analytics 4, measurement ID G-84QLB6EYLV, and the Google Tag Manager container GTM-P4W4WZCS.",
-          "Before that container loads, an inline script sets Google Consent Mode. By default it denies ad_storage, ad_user_data, ad_personalization, and analytics_storage. Those four signals start as granted only if the localStorage key csi-consent already has the value granted. functionality_storage and security_storage stay granted because the site needs them to work; they are not used for measurement or advertising.",
-          "We store two keys in localStorage. csi-consent remembers whether you accepted or rejected measurement. csi-theme stores whether you prefer the light or dark theme and is not a tracking cookie. Google measurement cookies run only after you accept. If you reject, they stay off."
+          "The HTML of every page includes Google Analytics 4, measurement ID G-84QLB6EYLV, and the Google Tag Manager container GTM-TJ97JP89.",
+          "Before that container loads, an inline script sets Google Consent Mode. If you already chose before (localStorage key csi-consent), your choice is respected. On your first visit, ad_storage, ad_user_data, ad_personalization, and analytics_storage start granted, unless your browser is in a European time zone or sends the Global Privacy Control signal: in those cases they start denied. functionality_storage and security_storage stay granted because the site needs them to work; they are not used for measurement or advertising.",
+          "We store two keys in localStorage. csi-consent remembers whether you accepted or rejected measurement. csi-theme stores whether you prefer the light or dark theme and is not a tracking cookie. Google measurement cookies may run from your first visit, as described above. If you reject, they stay off."
         ]
       },
       {

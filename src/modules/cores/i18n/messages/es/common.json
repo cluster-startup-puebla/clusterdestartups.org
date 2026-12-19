@@ -45,7 +45,7 @@
     "cookies": "Aviso de cookies"
   },
   "CookieBanner": {
-    "text": "Usamos cookies de medición solo si lo aceptas. Con el formulario tratamos tu nombre, correo y mensaje para responderte.",
+    "text": "Usamos cookies de medición; puedes rechazarlas. Con el formulario tratamos tu nombre, correo y mensaje para responderte.",
     "accept": "Aceptar",
     "reject": "Rechazar",
     "privacy": "Aviso de privacidad",

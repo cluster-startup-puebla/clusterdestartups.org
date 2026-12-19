@@ -40,8 +40,8 @@
       {
         "heading": "Cookies and measurement",
         "paragraphs": [
-          "If you accept cookies, we measure site use with Google Analytics 4, measurement ID G-84QLB6EYLV, and with Google Tag Manager, container GTM-P4W4WZCS.",
-          "If you decline cookies, measurement stays denied through Consent Mode.",
+          "We measure site use with Google Analytics 4, measurement ID G-84QLB6EYLV, and with Google Tag Manager, container GTM-TJ97JP89. On your first visit measurement starts active, unless your browser is in a European time zone or sends the Global Privacy Control signal.",
+          "If you decline cookies in the notice, measurement stays denied through Consent Mode.",
           "You can change your mind by deleting the localStorage key csi-consent and reloading the page. The site will ask again."
         ]
       },

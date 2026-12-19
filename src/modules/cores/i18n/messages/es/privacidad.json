@@ -40,8 +40,8 @@
       {
         "heading": "Cookies y medición",
         "paragraphs": [
-          "Si aceptas las cookies, medimos el uso del sitio con Google Analytics 4, medición G-84QLB6EYLV, y con Google Tag Manager, contenedor GTM-P4W4WZCS.",
-          "Si rechazas las cookies, la medición permanece negada mediante Consent Mode.",
+          "Medimos el uso del sitio con Google Analytics 4, medición G-84QLB6EYLV, y con Google Tag Manager, contenedor GTM-TJ97JP89. En tu primera visita la medición inicia activa, salvo que tu navegador esté en horario de Europa o envíe la señal Global Privacy Control.",
+          "Si rechazas las cookies en el aviso, la medición permanece negada mediante Consent Mode.",
           "Puedes cambiar de opinión: borra la clave csi-consent de localStorage y recarga la página. El sitio volverá a preguntarte."
         ]
       },

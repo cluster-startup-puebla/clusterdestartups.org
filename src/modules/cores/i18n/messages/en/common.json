@@ -45,7 +45,7 @@
     "cookies": "Cookie notice"
   },
   "CookieBanner": {
-    "text": "We use measurement cookies only if you accept them. The contact form uses your name, email, and message so we can reply.",
+    "text": "We use measurement cookies; you can reject them. The contact form uses your name, email, and message so we can reply.",
     "accept": "Accept",
     "reject": "Reject",
     "privacy": "Privacy notice",
