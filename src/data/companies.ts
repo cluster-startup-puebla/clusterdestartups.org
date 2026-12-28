@@ -741,7 +741,7 @@ export const companies: readonly Company[] = [
   },
   {
     slug: 'franki',
-    verified: false,
+    verified: true,
     name: 'Franki',
     logo: '/empresas/franki.webp',
     region: {
@@ -1266,7 +1266,7 @@ export const companies: readonly Company[] = [
   },
   {
     slug: 'luyoa',
-    verified: false,
+    verified: true,
     name: 'Luyoa',
     logo: '/empresas/luyoa.webp',
     logoDark: true,
@@ -1573,7 +1573,8 @@ export const companies: readonly Company[] = [
       email: 'hola@neotalentacademy.com',
       phone: '+52 993 148 3325'
     }
-  },  {
+  },
+  {
     slug: 'netv',
     verified: true,
     name: 'NETV',
@@ -2180,7 +2181,8 @@ export const companies: readonly Company[] = [
       email: 'contacto@romiai.com.mx',
       phone: '+52 221 193 8700'
     }
-  },  {
+  },
+  {
     slug: 'sabia',
     verified: true,
     name: 'Sabia',
