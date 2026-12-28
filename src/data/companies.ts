@@ -1265,6 +1265,82 @@ export const companies: readonly Company[] = [
     }
   },
   {
+    slug: 'luyoa',
+    verified: false,
+    name: 'Luyoa',
+    logo: '/empresas/luyoa.webp',
+    logoDark: true,
+    region: {
+      es: 'Ciudad de México, México',
+      en: 'Mexico City, Mexico'
+    },
+    location: {
+      address: 'Cda. Augusto Rodin 498, Insurgentes Mixcoac, Benito Juárez, 03920 Ciudad de México',
+      lat: 19.378823,
+      lng: -99.182320,
+    },
+    shortDescription: {
+      es: 'Tarjeta de lealtad digital para cafeterías, restaurantes y cadenas: el cliente la guarda en Apple Wallet o Google Wallet, sin descargar una app.',
+      en: 'Digital loyalty card for cafés, restaurants and chains: the customer keeps it in Apple Wallet or Google Wallet, with no app to download.'
+    },
+    industries: ['software'],
+    problem: {
+      es: 'La tarjeta de papel se pierde o llega llena de sellos que nadie registró. Una app de puntos pide una descarga que casi nadie hace. El negocio no sabe quién dejó de venir, y las promociones salen sin medir si alguien regresó por ellas.',
+      en: 'A paper card gets lost or comes back full of stamps nobody recorded. A points app asks for a download almost nobody makes. The business does not know who stopped coming, and promotions go out without measuring whether anyone came back for them.'
+    },
+    solution: {
+      es: 'Luyoa es una tarjeta de lealtad digital para cafeterías, restaurantes y cadenas en México. El cliente escanea un QR y la guarda en Apple Wallet o Google Wallet, con el logo y los colores del negocio. Cada visita suma un sello, puntos o cashback, en cualquier sucursal y en la misma tarjeta. El negocio ve visitas, clientes que regresan y recompensas de cada sucursal en un solo panel, y le escribe al cliente cuando deja de venir. Se conecta con Odoo, Soft Restaurant, Wansoft y Loyverse; sin integración, el equipo suma el sello desde un celular o una tablet en caja. Los datos de los clientes son del negocio.',
+      en: 'Luyoa is a digital loyalty card for cafés, restaurants and chains in Mexico. The customer scans a QR code and saves it in Apple Wallet or Google Wallet, with the business logo and colors. Each visit adds a stamp, points or cashback, at any branch and on the same card. The business sees visits, returning customers and rewards for each branch in one panel, and writes to the customer when they stop coming. It connects with Odoo, Soft Restaurant, Wansoft and Loyverse; without an integration, the team adds the stamp from a phone or a tablet at the till. Customer data belongs to the business.'
+    },
+    catalog: [
+      {
+        name: {
+          es: 'Starter',
+          en: 'Starter'
+        },
+        description: {
+          es: 'Hasta 250 tarjetas, sellos digitales, 10 notificaciones push al mes, push de cumpleaños y un dashboard de visitas y retención básica. $699 MXN al mes por sucursal más IVA; el plan anual baja a $594 MXN al mes por sucursal más IVA.',
+          en: 'Up to 250 cards, digital stamps, 10 push notifications a month, a birthday push and a dashboard of visits and basic retention. $699 MXN a month per branch plus tax; the annual plan drops to $594 MXN a month per branch plus tax.'
+        }
+      },
+      {
+        name: {
+          es: 'Core',
+          en: 'Core'
+        },
+        description: {
+          es: 'Hasta 600 tarjetas, CRM, segmentación, reseñas en Google, notificaciones por geolocalización e ilimitadas, Método LUYOA y un experto en fidelización. $999 MXN al mes por sucursal más IVA; el anual, $849 MXN.',
+          en: 'Up to 600 cards, CRM, segmentation, Google reviews, geolocation and unlimited notifications, the LUYOA Method and a loyalty specialist. $999 MXN a month per branch plus tax; the annual plan, $849 MXN.'
+        }
+      },
+      {
+        name: {
+          es: 'Grow',
+          en: 'Grow'
+        },
+        description: {
+          es: 'Para negocios con 2 sucursales: tarjetas ilimitadas, recompensas en todo el grupo, campañas automáticas, conexión al punto de venta y analítica entre sucursales. $1,429 MXN al mes por sucursal más IVA; el anual, $1,215 MXN.',
+          en: 'For businesses with 2 branches: unlimited cards, rewards across the group, automatic campaigns, point-of-sale connection and analytics across branches. $1,429 MXN a month per branch plus tax; the annual plan, $1,215 MXN.'
+        }
+      },
+      {
+        name: {
+          es: 'Enterprise',
+          en: 'Enterprise'
+        },
+        description: {
+          es: 'Para 3 sucursales o más: franquicias, cadenas y grupos. Cotización por grupo, con integraciones a medida, reglas y reportes por sucursal, y arranque por etapas.',
+          en: 'For 3 branches or more: franchises, chains and groups. A quote per group, with custom integrations, rules and reports by branch, and a staged rollout.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://luyoa.com/',
+      email: 'hello@luyoa.com',
+      phone: '+52 55 1837 1026'
+    }
+  },
+  {
     slug: 'mileva-dynamics',
     verified: true,
     name: 'Mileva Dynamics',
