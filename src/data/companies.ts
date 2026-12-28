@@ -804,6 +804,87 @@ export const companies: readonly Company[] = [
     }
   },
   {
+    slug: 'fytic',
+    verified: false,
+    name: 'FyTic',
+    logo: '/empresas/fytic.webp',
+    logoDark: true,
+    region: {
+      es: 'Monterrey y Ciudad de México, México',
+      en: 'Monterrey and Mexico City, Mexico'
+    },
+    shortDescription: {
+      es: 'Software de gestión legal con IA para despachos y áreas legales: expedientes, plazos e investigación con cita.',
+      en: 'Legal management software with AI for firms and legal teams: case files, deadlines and cited research.'
+    },
+    industries: ['legaltech'],
+    problem: {
+      es: 'En el despacho el avance de un asunto vive en chats, plazos en la cabeza de alguien y la investigación jurídica se va en horas de búsqueda. Si el responsable no está, el expediente se detiene y el cliente llama para preguntar en qué va.',
+      en: 'In a firm, the progress of a matter lives in chats, deadlines sit in someone’s head and legal research takes hours of searching. If the person in charge is away, the file stops and the client calls to ask where it stands.'
+    },
+    solution: {
+      es: 'FyTic reúne expedientes, plazos, investigación y contratos para equipos legales en México y LATAM. Cada asunto tiene línea de tiempo, responsables y documentos. La investigación consulta más de 50,000 fuentes, entre ellas SCJN, DOF y jurisprudencia, y cita el documento original. Sus términos describen la plataforma como versión alpha, en prueba con usuarios reales.',
+      en: 'FyTic brings case files, deadlines, research and contracts together for legal teams in Mexico and LATAM. Each matter has a timeline, owners and documents. Research searches more than 50,000 sources, including SCJN, DOF and case law, and cites the original document. Their terms describe the platform as an alpha version, in trial with real users.'
+    },
+    catalog: [
+      {
+        name: {
+          es: 'Expedientes y plazos',
+          en: 'Case files and deadlines'
+        },
+        description: {
+          es: 'Línea de tiempo por asunto, responsables, documentos y plazos con alerta. El Boletín Judicial se conecta en los planes Pro y Firm. Roles, permisos y bitácora quedan visibles para el equipo.',
+          en: 'A timeline per matter, owners, documents and deadlines with alerts. The Judicial Bulletin connects on the Pro and Firm plans. Roles, permissions and the activity log stay visible to the team.'
+        }
+      },
+      {
+        name: {
+          es: 'Investigación con cita',
+          en: 'Cited research'
+        },
+        description: {
+          es: 'Consulta jurisprudencia, leyes y los archivos del despacho. Cada respuesta cita la fuente exacta para revisar el documento original. El sitio reporta más de 50,000 fuentes jurídicas verificadas.',
+          en: 'Search case law, statutes and the firm’s own files. Each answer cites the exact source so the original document can be checked. The site reports more than 50,000 verified legal sources.'
+        }
+      },
+      {
+        name: {
+          es: 'Contratos, firma y portal',
+          en: 'Contracts, signature and portal'
+        },
+        description: {
+          es: 'Plantillas, versiones y firma electrónica, más un portal para que el cliente vea el avance y los documentos compartidos. Las automatizaciones y agentes se configuran por cliente o asunto.',
+          en: 'Templates, versions and electronic signature, plus a portal so the client can see progress and shared documents. Automations and agents are set per client or matter.'
+        }
+      },
+      {
+        name: {
+          es: 'Planes',
+          en: 'Plans'
+        },
+        description: {
+          es: 'Se paga por usuario al mes, en dólares. Individual: Starter $27, Practice $113, Pro $176 y Firm $243. En paquete, con mínimo de usuarios: Starter $24 (5), Practice $99 (10), Pro $149 (15) y Firm $199 (20). Todos incluyen investigación con IA, línea de tiempo, contratos y plantillas.',
+          en: 'Billed per user per month, in dollars. Individual: Starter $27, Practice $113, Pro $176 and Firm $243. In a package, with a minimum number of users: Starter $24 (5), Practice $99 (10), Pro $149 (15) and Firm $199 (20). Every plan includes AI research, a timeline, contracts and templates.'
+        }
+      },
+      {
+        name: {
+          es: 'FyTic Legal Ops Certification',
+          en: 'FyTic Legal Ops Certification'
+        },
+        description: {
+          es: 'Certificación del 18 al 22 de enero de 2027, impartida por Luis Joao Vallejo. Precio regular $2,499 MXN, IVA incluido. El temario cubre diagnóstico operativo, equipo, plazos, tecnología aplicada al litigio y rentabilidad.',
+          en: 'Certification from 18 to 22 January 2027, taught by Luis Joao Vallejo. Regular price $2,499 MXN, tax included. The syllabus covers operational diagnosis, the team, deadlines, technology applied to litigation and profitability.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://www.fytic.com.mx/',
+      demo: 'https://app.fytic.tech',
+      email: 'contacto@fytic.com.mx'
+    }
+  },
+  {
     slug: 'gogotrack',
     verified: true,
     name: 'GoGoTrack',
