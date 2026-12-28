@@ -1499,6 +1499,81 @@ export const companies: readonly Company[] = [
     }
   },
   {
+    slug: 'neo-talent-academy',
+    verified: true,
+    name: 'Neo Talent Academy',
+    logo: '/empresas/neo-talent-academy.webp',
+    logoDark: true,
+    region: {
+      es: 'Ciudad de México, México',
+      en: 'Mexico City, Mexico'
+    },
+    location: {
+      address: 'Lago Alberto 300, Anáhuac I Secc, Miguel Hidalgo, 11320 Ciudad de México',
+      lat: 19.439838,
+      lng: -99.182307,
+    },
+    shortDescription: {
+      es: 'Orientación vocacional y profesional con evaluaciones psicométricas, para secundaria, bachillerato y reorientación de carrera.',
+      en: 'Vocational and career guidance with psychometric assessments, for middle school, high school and a career change.'
+    },
+    industries: ['edtech'],
+    problem: {
+      es: 'En México, una mala elección académica cuesta más de 4,000 USD por semestre. El 40% de quienes entran a la universidad abandonan o cambian de carrera en los primeros semestres, y 8 de cada 10 alumnos no concluyen por falta de claridad vocacional. Un test escolar que solo mide intereses no alcanza para elegir bachillerato, carrera o un cambio de rumbo.',
+      en: 'In Mexico, a poor academic choice costs more than 4,000 USD a semester. 40% of people who enter university drop out or change majors in the first semesters, and 8 in 10 students do not finish for lack of vocational clarity. A school test that only measures interests is not enough to choose high school, a degree or a change of path.'
+    },
+    solution: {
+      es: 'Neo Talent Academy es un hub de orientación vocacional y profesional. La batería psicométrica digital evalúa aptitudes, inteligencias múltiples y rasgos de personalidad. Un motor de recomendación con machine learning cruza ese perfil con datos del mercado laboral y propone carreras, universidades o puestos. Hay tres rutas: prevocacional para secundaria (12 a 14 años), vocacional para bachillerato (15 años en adelante) y reorientación para egresados y profesionales (21 años en adelante). El checklist gratuito manda el diagnóstico al correo. Para colegios y equipos de recursos humanos arman talleres, evaluaciones y vinculación con universidades.',
+      en: 'Neo Talent Academy is a vocational and career guidance hub. The digital psychometric battery assesses aptitudes, multiple intelligences and personality traits. A machine-learning recommendation engine crosses that profile with labor-market data and proposes degrees, universities or roles. There are three paths: pre-vocational for middle school (ages 12 to 14), vocational for high school (15 and up) and reorientation for graduates and professionals (21 and up). The free checklist sends the diagnosis by email. For schools and human-resources teams they run workshops, assessments and university placement.'
+    },
+    catalog: [
+      {
+        name: {
+          es: 'Orientación Prevocacional',
+          en: 'Pre-vocational guidance'
+        },
+        description: {
+          es: 'Middle School Test para 12 a 14 años. Ayuda a elegir el área propedéutica y el formato de bachillerato. El plan gratuito abre la exploración. Prevocacional Esencial cuesta 250 USD: batería psicométrica, reporte en la plataforma y recomendación de modelos educativos y summer camps. Pro, a 350 USD, suma hoja de ruta y sesión de feedback. Mentoría, a 450 USD, incluye 6 sesiones de autoconocimiento.',
+          en: 'Middle School Test for ages 12 to 14. It helps choose the preparatory track and the high-school format. The free plan opens the exploration. Prevocacional Esencial costs 250 USD: a psychometric battery, a report on the platform and a recommendation of education models and summer camps. Pro, at 350 USD, adds a roadmap and a feedback session. Mentoría, at 450 USD, includes 6 self-knowledge sessions.'
+        }
+      },
+      {
+        name: {
+          es: 'Orientación Vocacional',
+          en: 'Vocational guidance'
+        },
+        description: {
+          es: 'Para bachillerato, de 15 años en adelante. Identifica carreras y universidades compatibles con el perfil. Explorer Free es gratuito. Explorer Pagado cuesta 250 USD: batería premium, sesión de resultados con el alumno y sus padres, y lista de carreras y universidades. Profesional, a 350 USD, suma mentoría de aplicaciones. Elite, a 450 USD, suma counseling universitario, exámenes de admisión y estrategia de becas.',
+          en: 'For high school, from age 15. It identifies degrees and universities that fit the profile. Explorer Free is free. Explorer Pagado costs 250 USD: a premium battery, a results session with the student and their parents, and a list of degrees and universities. Profesional, at 350 USD, adds application mentoring. Elite, at 450 USD, adds university counseling, admission exams and a scholarship strategy.'
+        }
+      },
+      {
+        name: {
+          es: 'Reorientación Profesional',
+          en: 'Career reorientation'
+        },
+        description: {
+          es: 'Career Guidance Assessment para 21 años en adelante. Ayuda a elegir industria, puestos y posgrado. Strategic Mapping Free es un mapeo self-service. El plan de pago cuesta 350 USD: batería avanzada, auditoría de perfil con enfoque de market fit y los 3 sectores con mayor potencial. Career Pivot, a 450 USD, suma plan de posgrados y brechas de habilidades. Executive Path, a 550 USD, suma counseling de liderazgo, headhunters y networking.',
+          en: 'Career Guidance Assessment for ages 21 and up. It helps choose an industry, roles and a graduate program. Strategic Mapping Free is a self-service map. The paid plan costs 350 USD: an advanced battery, a profile audit with a market-fit focus and the 3 sectors with the most potential. Career Pivot, at 450 USD, adds a graduate-program plan and skill gaps. Executive Path, at 550 USD, adds leadership counseling, headhunters and networking.'
+        }
+      },
+      {
+        name: {
+          es: 'Neo Summer Finlandia 2027',
+          en: 'Neo Summer Finland 2027'
+        },
+        description: {
+          es: 'Dos semanas en Aalto University, del 16 al 31 de julio de 2027, para alumnos de 16 y 17 años que quieren descubrir qué carrera estudiar. Programa con Aalto University Summer School: 35 lugares, todo incluido.',
+          en: 'Two weeks at Aalto University, from 16 to 31 July 2027, for students aged 16 and 17 who want to find out which degree to study. A program with Aalto University Summer School: 35 places, all inclusive.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://neotalentacademy.com/',
+      email: 'hola@neotalentacademy.com',
+      phone: '+52 993 148 3325'
+    }
+  },  {
     slug: 'netv',
     verified: true,
     name: 'NETV',
