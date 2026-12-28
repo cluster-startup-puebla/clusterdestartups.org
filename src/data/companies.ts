@@ -1459,6 +1459,77 @@ export const companies: readonly Company[] = [
     }
   },
   {
+    slug: 'microin',
+    verified: false,
+    name: 'MicroIN',
+    logo: '/empresas/microin.webp',
+    region: {
+      es: 'Puebla, México',
+      en: 'Puebla, Mexico'
+    },
+    shortDescription: {
+      es: 'Plataforma de protección celular y microencapsulación para que los bioinsumos resistan almacenamiento, transporte y campo.',
+      en: 'Cell-protection and microencapsulation platform so bioinputs can withstand storage, transport and the field.'
+    },
+    industries: ['agtech'],
+    problem: {
+      es: 'Muchos microorganismos y otros insumos biológicos son sensibles al estrés: temperatura, almacenamiento, transporte y condiciones de aplicación. Sin una formulación que preserve su viabilidad, el bioinsumo pierde efectividad antes de llegar al cultivo.',
+      en: 'Many microorganisms and other biological inputs are sensitive to stress: temperature, storage, transport and application conditions. Without a formulation that preserves their viability, the bioinput loses effectiveness before it reaches the crop.'
+    },
+    solution: {
+      es: 'MicroIN replica a escala el mecanismo con el que microorganismos resistentes forman capas y biomateriales de protección. Su plataforma combina protección celular, encapsulación y bioinformática para transformar bioinsumos sensibles en resistentes, en distintos formatos de aplicación. No compite con los bioinsumos: desarrolla la tecnología para potenciarlos. El sitio reporta más de 40 años de experiencia conjunta.',
+      en: 'MicroIN replicates at scale the mechanism by which resilient microorganisms form protective layers and biomaterials. Its platform combines cell protection, encapsulation and bioinformatics to turn sensitive bioinputs into resilient ones, across different application formats. It does not compete with bioinputs: it builds the technology to strengthen them. The site reports more than 40 years of combined experience.'
+    },
+    catalog: [
+      {
+        name: {
+          es: 'Plataforma de protección celular',
+          en: 'Cell-protection platform'
+        },
+        description: {
+          es: 'Diseña estrategias de protección y formulación a partir de datos: microencapsulación avanzada y bioinformática, con validación por etapas. El sitio reporta 60% menos ensayos de prueba y error.',
+          en: 'Designs protection and formulation strategies from data: advanced microencapsulation and bioinformatics, with staged validation. The site reports 60% fewer trial-and-error assays.'
+        }
+      },
+      {
+        name: {
+          es: 'PoC pagada',
+          en: 'Paid proof of concept'
+        },
+        description: {
+          es: 'Validación inicial con métricas de éxito acordadas, para que el cliente compruebe la tecnología y el caso de negocio antes de invertir en planta.',
+          en: 'Initial validation with agreed success metrics, so the client can check the technology and the business case before investing in a plant.'
+        }
+      },
+      {
+        name: {
+          es: 'Validación extendida',
+          en: 'Extended validation'
+        },
+        description: {
+          es: 'Pruebas de robustez y estabilidad, y preparación de la transferencia.',
+          en: 'Robustness and stability testing, and preparation for transfer.'
+        }
+      },
+      {
+        name: {
+          es: 'Transfer-Ready',
+          en: 'Transfer-Ready'
+        },
+        description: {
+          es: 'Paquete con protocolo, parámetros de calidad y lineamientos de implementación para llevar la formulación a escala industrial.',
+          en: 'A package with the protocol, quality parameters and implementation guidelines to take the formulation to industrial scale.'
+        }
+      }
+    ],
+    contact: {
+      person: 'Victoria Conde',
+      role: 'CSO',
+      website: 'https://microinbio.com/home/',
+      email: 'victoriaconde@microinbio.com'
+    }
+  },
+  {
     slug: 'naaleens',
     verified: true,
     name: 'Naaleens',

@@ -309,6 +309,33 @@ export const founders: readonly Founder[] = [
     },
     alumnusOf: [{ universitySlug: "upaep" }],
   },
+  {
+    slug: "victoria-conde",
+    verified: false,
+    woman: true,
+    name: "Victoria Conde",
+    role: "CSO y cofundadora",
+    companySlug: "microin",
+    photo: "/fundadores/victoria-conde.webp",
+    linkedin: "https://www.linkedin.com/in/victoria-conde/",
+    bio: {
+      es: "Doctora en biotecnología y CSO cofundadora de MicroIN, plataforma de protección celular y microencapsulación para bioinsumos.",
+      en: "PhD in biotechnology. She is co-founder and CSO of MicroIN, a cell-protection and microencapsulation platform for bioinputs.",
+    },
+  },
+  {
+    slug: "miguel-berretta",
+    verified: false,
+    name: "Miguel Berretta",
+    role: "CEO y cofundador",
+    companySlug: "microin",
+    photo: "/fundadores/miguel-berretta.webp",
+    linkedin: "https://www.linkedin.com/in/miguel-berretta-25a453144/",
+    bio: {
+      es: "Maestro en finanzas y CEO cofundador de MicroIN.",
+      en: "He holds a master's in finance and is co-founder and CEO of MicroIN.",
+    },
+  },
 ];
 
 export function getFounder(slug: string) {
