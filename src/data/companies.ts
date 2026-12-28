@@ -2106,6 +2106,81 @@ export const companies: readonly Company[] = [
     }
   },
   {
+    slug: 'romi',
+    verified: true,
+    name: 'ROMI',
+    logo: '/empresas/romi.webp',
+    region: {
+      es: 'Puebla, México',
+      en: 'Puebla, Mexico'
+    },
+    location: {
+      address: 'Hospital Ángeles Puebla, Av. Kepler No. 2143, Torre 1, Consultorio 186, CP 72820, Reserva Territorial Atlixcáyotl, Puebla',
+      lat: 19.022050,
+      lng: -98.231600,
+    },
+    shortDescription: {
+      es: 'Asistente médico virtual que orienta a pacientes y acompaña a consultorios, sin sustituir al especialista.',
+      en: 'Virtual medical assistant that guides patients and supports clinics, without replacing the specialist.'
+    },
+    industries: ['healthtech'],
+    problem: {
+      es: 'Quien tiene una duda de salud no siempre sabe si esperar, ir a consulta o buscar a un especialista. Del otro lado, el consultorio llega a la cita sin el contexto del paciente y el seguimiento se queda en mensajes sueltos.',
+      en: 'Someone with a health question does not always know whether to wait, go to a consult or look for a specialist. On the other side, the clinic arrives at the appointment without the patient context, and follow-up stays in loose messages.'
+    },
+    solution: {
+      es: 'ROMI acompaña a pacientes y consultorios con asistencia virtual, seguimiento y herramientas clínicas. El chat gratuito orienta dudas generales, está disponible 24/7 por WhatsApp y canaliza hacia especialistas. No sustituye una consulta: la decisión médica permanece en manos del profesional. Para la práctica, un asistente de IA organiza información, acompaña el seguimiento y deja contexto útil desde el inicio de la consulta. El ecosistema incluye telesalud, formación médica e investigación. El sitio reporta más de 16 mil interacciones atendidas.',
+      en: 'ROMI supports patients and clinics with virtual assistance, follow-up and clinical tools. The free chat guides general questions, is available 24/7 on WhatsApp and refers people to specialists. It does not replace a consult: the medical decision stays with the professional. For the practice, an AI assistant organizes information, supports follow-up and leaves useful context from the start of the visit. The ecosystem includes telehealth, medical training and research. The site reports more than 16 thousand interactions handled.'
+    },
+    catalog: [
+      {
+        name: {
+          es: 'Chat ROMI gratuito',
+          en: 'Free ROMI chat'
+        },
+        description: {
+          es: 'Orientación general 24/7 por WhatsApp. Resuelve dudas frecuentes, ayuda a decidir el siguiente paso y canaliza hacia especialistas, sin sustituir una consulta médica.',
+          en: 'General guidance 24/7 on WhatsApp. It answers common questions, helps decide the next step and refers people to specialists, without replacing a medical consult.'
+        }
+      },
+      {
+        name: {
+          es: 'ROMI para tu práctica',
+          en: 'ROMI for your practice'
+        },
+        description: {
+          es: 'Asistente de IA para el consultorio: organiza información, acompaña el seguimiento del paciente y deja contexto útil antes de la consulta. El criterio clínico sigue en manos del profesional.',
+          en: 'An AI assistant for the clinic: it organizes information, supports patient follow-up and leaves useful context before the visit. Clinical judgment stays with the professional.'
+        }
+      },
+      {
+        name: {
+          es: 'Telesalud',
+          en: 'Telehealth'
+        },
+        description: {
+          es: 'Consulta remota, preparación previa y seguimiento cuando el usuario necesita conectar con especialistas.',
+          en: 'Remote consults, prior preparation and follow-up when the user needs to connect with specialists.'
+        }
+      },
+      {
+        name: {
+          es: 'Demos clínicas',
+          en: 'Clinical demos'
+        },
+        description: {
+          es: 'NutriROMI, expediente de nutrición; ROMImente, expediente de psicología; LAION, IA en oncología; y LUMA by ROMI, agenda virtual con recordatorios y seguimiento.',
+          en: 'NutriROMI, a nutrition record; ROMImente, a psychology record; LAION, AI in oncology; and LUMA by ROMI, a virtual calendar with reminders and follow-up.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://romiai.com.mx/es',
+      demo: 'https://romiai.com.mx/es/apps',
+      email: 'contacto@romiai.com.mx',
+      phone: '+52 221 193 8700'
+    }
+  },  {
     slug: 'sabia',
     verified: true,
     name: 'Sabia',
