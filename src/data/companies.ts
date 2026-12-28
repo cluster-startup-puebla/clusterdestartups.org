@@ -740,6 +740,70 @@ export const companies: readonly Company[] = [
     }
   },
   {
+    slug: 'franki',
+    verified: false,
+    name: 'Franki',
+    logo: '/empresas/franki.webp',
+    region: {
+      es: 'Bogotá, Colombia',
+      en: 'Bogotá, Colombia'
+    },
+    location: {
+      address: 'Calle 127 #58-45, Bogotá D.C., Colombia',
+      lat: 4.706723,
+      lng: -74.053969,
+    },
+    shortDescription: {
+      es: 'Asistencia, turnos, capacitación y reportes de nómina para el personal operativo de cafeterías, restaurantes y hoteles.',
+      en: 'Attendance, shifts, training and payroll reports for frontline staff at cafés, restaurants and hotels.'
+    },
+    industries: ['hrtech'],
+    problem: {
+      es: 'El personal operativo marca en huelleros, arma turnos a mano y pasa horas extra, ausencias y retrasos a la nómina volviendo a digitar. En equipos con varias sedes y mucha rotación, ese trabajo administrativo se come el tiempo de quien debería estar en la operación.',
+      en: 'Frontline staff clock in on fingerprint readers, shifts are built by hand, and overtime, absences and lateness are typed again into payroll. On teams with several sites and high turnover, that paperwork takes the time of the people who should be running the operation.'
+    },
+    solution: {
+      es: 'Franki organiza turnos, controla la asistencia, capacita al equipo y prepara las novedades de nómina. Cada persona marca entrada y salida con biometría facial y georreferenciación, desde el celular, una tablet de la sede o el computador, sin huelleros. El registro del día clasifica llegadas a tiempo o tarde. Los reportes de horas trabajadas, horas extra, ausencias y retrasos quedan listos para descargar. Franki no liquida la nómina: entrega el insumo y se conecta con Siigo, Helisa, Siesa, World Office, el POS Toteat y más de 100 integraciones.',
+      en: 'Franki organizes shifts, tracks attendance, trains the team and prepares payroll inputs. Each person clocks in and out with facial biometrics and geolocation, from a phone, a tablet at the site or a computer, without fingerprint readers. The daily log marks arrivals as on time or late. Reports of hours worked, overtime, absences and lateness are ready to download. Franki does not run payroll: it delivers the input and connects with Siigo, Helisa, Siesa, World Office, the Toteat POS and more than 100 integrations.'
+    },
+    catalog: [
+      {
+        name: {
+          es: 'Plan Pro',
+          en: 'Pro plan'
+        },
+        description: {
+          es: 'Control de asistencia con reconocimiento facial y georreferenciación, turnos con IA, cálculo de horas extra y ausencias, reportes exportables y encuesta de satisfacción al marcar la salida. Desde $120.000 COP al mes para un equipo de 10 colaboradores.',
+          en: 'Attendance with facial recognition and geolocation, AI shifts, overtime and absence calculation, exportable reports and a satisfaction survey at clock-out. From $120,000 COP a month for a team of 10 people.'
+        }
+      },
+      {
+        name: {
+          es: 'Plan Premium',
+          en: 'Premium plan'
+        },
+        description: {
+          es: 'Todo lo de Pro, más academia virtual con cursos y evaluaciones en la app, y encuestas de satisfacción del cliente por QR o en una tablet de la sede. Desde $180.000 COP al mes para un equipo de 10 colaboradores.',
+          en: 'Everything in Pro, plus a virtual academy with courses and assessments in the app, and customer satisfaction surveys by QR or on a tablet at the site. From $180,000 COP a month for a team of 10 people.'
+        }
+      },
+      {
+        name: {
+          es: 'Plan Franki',
+          en: 'Franki plan'
+        },
+        description: {
+          es: 'Todo lo de Premium, más checklists de apertura y cierre, inspecciones y formularios a la medida, con evidencia fotográfica. Desde $200.000 COP al mes para un equipo de 10 colaboradores. El soporte es ilimitado y gratuito en todos los planes.',
+          en: 'Everything in Premium, plus opening and closing checklists, inspections and custom forms, with photo evidence. From $200,000 COP a month for a team of 10 people. Support is unlimited and free on every plan.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://franki.ai/',
+      email: 'juan@franki.ai'
+    }
+  },
+  {
     slug: 'gogotrack',
     verified: true,
     name: 'GoGoTrack',
