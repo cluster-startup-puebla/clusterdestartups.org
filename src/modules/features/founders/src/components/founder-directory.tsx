@@ -70,6 +70,14 @@ export function FounderDirectory({ founders, locale, labels }: FounderDirectoryP
 
     return [
       {
+        key: "woman",
+        label: womanLabel,
+        options:
+          womanCount > 0
+            ? [{ value: "1", label: womanLabel, count: womanCount }]
+            : [],
+      },
+      {
         key: "industry",
         label: labels.industry,
         options: industryOrder
@@ -78,7 +86,8 @@ export function FounderDirectory({ founders, locale, labels }: FounderDirectoryP
             value: id,
             label: localize(STARTUP_INDUSTRIES[id], locale),
             count: industryCounts.get(id) ?? 0,
-          })),
+          }))
+          .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, locale)),
       },
       {
         key: "region",
@@ -86,14 +95,6 @@ export function FounderDirectory({ founders, locale, labels }: FounderDirectoryP
         options: Array.from(regionCounts.entries())
           .sort((a, b) => b[1] - a[1])
           .map(([value, count]) => ({ value, label: value, count })),
-      },
-      {
-        key: "woman",
-        label: womanLabel,
-        options:
-          womanCount > 0
-            ? [{ value: "1", label: womanLabel, count: womanCount }]
-            : [],
       },
     ].filter((section) => section.options.length > 0);
   }, [founders, locale, labels, womanLabel]);

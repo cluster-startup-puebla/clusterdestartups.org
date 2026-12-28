@@ -310,6 +310,19 @@ export const founders: readonly Founder[] = [
     alumnusOf: [{ universitySlug: "upaep" }],
   },
   {
+    slug: "gabriela-soria-marroquin",
+    verified: false,
+    woman: true,
+    name: "Gabriela Soria Marroquín",
+    role: "COO y cofundadora",
+    companySlug: "luyoa",
+    linkedin: "https://www.linkedin.com/in/gabrielasoria",
+    bio: {
+      es: "Cofundadora y COO de Luyoa, tarjeta de lealtad digital para cafeterías, restaurantes y cadenas. Estudió Ingeniería en Negocios en el ITAM y tiene un MBA de IESE Business School.",
+      en: "Co-founder and COO of Luyoa, a digital loyalty card for cafés, restaurants and chains. She studied Business Engineering at ITAM and earned an MBA from IESE Business School.",
+    },
+  },
+  {
     slug: "victoria-conde",
     verified: false,
     woman: true,
@@ -334,6 +347,32 @@ export const founders: readonly Founder[] = [
     bio: {
       es: "Maestro en finanzas y CEO cofundador de MicroIN.",
       en: "He holds a master's in finance and is co-founder and CEO of MicroIN.",
+    },
+  },
+  {
+    slug: "german-gonzalez",
+    verified: false,
+    name: "Germán González",
+    role: "CEO",
+    companySlug: "eter",
+    photo: "/fundadores/german-gonzalez.webp",
+    linkedin: "https://www.linkedin.com/in/german-gonzalez-echeagaray/",
+    bio: {
+      es: "CEO de ETER, a cargo de la dirección clínica y la estrategia. Médico en práctica clínica activa, con MBA y maestría en inteligencia artificial aplicada a la salud.",
+      en: "CEO of ETER, leading clinical direction and strategy. He is a physician in active clinical practice, with an MBA and a master's in artificial intelligence applied to health.",
+    },
+  },
+  {
+    slug: "jose-ortiz",
+    verified: false,
+    name: "José Ortiz",
+    role: "CTO",
+    companySlug: "eter",
+    photo: "/fundadores/jose-ortiz.webp",
+    linkedin: "https://www.linkedin.com/in/jose-ortiz-sainz-de-rozas-22532933/",
+    bio: {
+      es: "CTO de ETER, a cargo de arquitectura y seguridad. Ingeniero sénior en Apple, con maestría en inteligencia artificial y más de una década construyendo software crítico.",
+      en: "CTO of ETER, leading architecture and security. He is a senior engineer at Apple, with a master's in artificial intelligence and more than a decade building critical software.",
     },
   },
 ];

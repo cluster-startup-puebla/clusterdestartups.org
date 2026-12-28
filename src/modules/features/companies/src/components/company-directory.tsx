@@ -124,6 +124,14 @@ export function CompanyDirectory({ companies, locale, labels }: CompanyDirectory
 
     const sections = [
       {
+        key: "woman",
+        label: womanLabel,
+        options:
+          womanCount > 0
+            ? [{ value: "1", label: womanLabel, count: womanCount }]
+            : [],
+      },
+      {
         key: "verified",
         label: statusLabel,
         selection: "single" as const,
@@ -143,7 +151,8 @@ export function CompanyDirectory({ companies, locale, labels }: CompanyDirectory
             value: id,
             label: localize(STARTUP_INDUSTRIES[id], locale),
             count: industryCounts.get(id) ?? 0,
-          })),
+          }))
+          .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, locale)),
       },
       {
         key: "batch",
@@ -160,14 +169,6 @@ export function CompanyDirectory({ companies, locale, labels }: CompanyDirectory
         options: Array.from(regionCounts.entries())
           .sort((a, b) => b[1] - a[1])
           .map(([value, count]) => ({ value, label: value, count })),
-      },
-      {
-        key: "woman",
-        label: womanLabel,
-        options:
-          womanCount > 0
-            ? [{ value: "1", label: womanLabel, count: womanCount }]
-            : [],
       },
     ];
 

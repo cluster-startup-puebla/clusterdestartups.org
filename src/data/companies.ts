@@ -40,14 +40,17 @@ export const STARTUP_INDUSTRIES = {
   agtech: { es: "Agtech", en: "Agtech" },
   climatech: { es: "Climatech", en: "Climatech" },
   edtech: { es: "Edtech", en: "Edtech" },
+  eventtech: { es: "Eventtech", en: "Eventtech" },
   gametech: { es: "Gametech", en: "Gametech" },
   healthtech: { es: "Healthtech", en: "Healthtech" },
   hrtech: { es: "HR Tech", en: "HR Tech" },
   industry40: { es: "Industria 4.0", en: "Industry 4.0" },
   legaltech: { es: "Legaltech", en: "Legaltech" },
   logistics: { es: "Logística", en: "Logistics" },
+  martech: { es: "Martech", en: "Martech" },
   mobility: { es: "Movilidad", en: "Mobility" },
   proptech: { es: "Proptech", en: "Proptech" },
+  retailtech: { es: "Retailtech", en: "Retailtech" },
   software: { es: "Software", en: "Software" },
   sportstech: { es: "Sportstech", en: "Sportstech" },
   taxtech: { es: "Taxtech", en: "Taxtech" },
@@ -344,6 +347,7 @@ export const companies: readonly Company[] = [
       es: 'Marketplace donde las marcas publican campañas y los creadores aplican, y centraliza las reseñas de restaurantes.',
       en: 'Marketplace where brands publish campaigns and creators apply, and it centralizes restaurant reviews.'
     },
+    industries: ['martech'],
     problem: {
       es: 'Las marcas pierden horas en cada campaña de creadores: revisan perfiles de Instagram uno por uno, cierran por DM o WhatsApp sin contrato y después no siguen entregables ni fechas. En restaurantes, las opiniones llegan a la vez por Google, TripAdvisor, Uber Eats, Instagram y delivery, y el equipo de operación no alcanza a leerlas.',
       en: 'Brands lose hours on every creator campaign: they review Instagram profiles one by one, close deals over DM or WhatsApp with no contract, and then do not track deliverables or dates. At restaurants, opinions arrive at once from Google, TripAdvisor, Uber Eats, Instagram and delivery, and the operations team cannot get through them.'
@@ -399,6 +403,7 @@ export const companies: readonly Company[] = [
       es: 'Plataforma digital de cupones, promociones y beneficios publicados por comercios y anunciantes.',
       en: 'Digital platform for coupons, promotions and benefits published by merchants and advertisers.'
     },
+    industries: ['retailtech'],
     solution: {
       es: 'Cuponerapp reúne cupones, promociones y beneficios de comercios y anunciantes en una app para iOS y Android y en el sitio web. En Shop el cupón se compra en línea, con tarjeta o efectivo, y se canjea en tienda dictando el folio. En la modalidad presencial se muestra el folio al pedir la cuenta. La app cubre las dos modalidades y avisa de ofertas exclusivas cerca de la ubicación; el sitio web solo permite Shop. Cuponerapp PRO es la suscripción con cupones exclusivos y acceso anticipado a ofertas. Integra lleva ese catálogo a empresas, para colaboradores o clientes. Viajes Cuponerapp vende paquetes todo incluido a 12 meses sin intereses.',
       en: 'Cuponerapp brings together coupons, promotions and benefits from merchants and advertisers in an iOS and Android app and on the website. In Shop the coupon is bought online, with a card or cash, and redeemed in store by giving the code. In person, the code is shown when asking for the check. The app covers both modes and sends alerts for exclusive offers nearby; the website only supports Shop. Cuponerapp PRO is the subscription with exclusive coupons and early access to offers. Integra takes that catalog to companies, for employees or customers. Viajes Cuponerapp sells all-inclusive packages at 12 months with no interest.'
@@ -533,6 +538,78 @@ export const companies: readonly Company[] = [
     }
   },
   {
+    slug: 'eter',
+    verified: false,
+    name: 'ETER',
+    logo: '/empresas/eter.webp',
+    region: {
+      es: 'Puebla, México',
+      en: 'Puebla, Mexico'
+    },
+    location: {
+      address: 'Tehuacán Norte 21, Col. La Paz, Puebla, Puebla. C.P. 72160',
+      lat: 19.055538,
+      lng: -98.222400,
+    },
+    shortDescription: {
+      es: 'Expediente clínico longitudinal e interoperable, con el paciente como eje de hospitales, clínicas y laboratorios.',
+      en: 'Longitudinal, interoperable clinical record, with the patient as the hub for hospitals, clinics and laboratories.'
+    },
+    industries: ['healthtech'],
+    problem: {
+      es: 'Sin antecedentes, medicación activa ni alergias documentadas, la anamnesis se reconstruye de memoria y sube el riesgo de eventos adversos e interacciones. Los resultados de laboratorio e imagen no acompañan al paciente entre instituciones: se repiten estudios, se retrasa el diagnóstico y crece el costo.',
+      en: 'Without history, active medication or documented allergies, the anamnesis is rebuilt from memory and the risk of adverse events and interactions rises. Lab and imaging results do not follow the patient between institutions: studies are repeated, diagnosis is delayed and cost grows.'
+    },
+    solution: {
+      es: 'ETER es un expediente clínico electrónico primario, no una capa sobre otro sistema. Reúne diagnósticos, medicación, laboratorio, imagen y notas en una historia longitudinal, estructurada y trazable. Cada institución conserva la autoría de lo que genera; el paciente es el punto donde converge la información. La arquitectura usa HL7 FHIR R4 e intercambia datos con LIS, PACS, farmacias y sistemas externos por API. Incluye conciliación medicamentosa, alertas de interacción y tamizaje de riesgo y adherencia. El médico entra desde el navegador, sin instalación; el sitio indica que para él el expediente es gratuito. ETER forma parte de NVIDIA Inception y fue acelerada por Emprelatam.',
+      en: 'ETER is a primary electronic health record, not a layer on top of another system. It brings diagnoses, medication, labs, imaging and notes into a longitudinal, structured and traceable history. Each institution keeps authorship of what it generates; the patient is the point where the information converges. The architecture uses HL7 FHIR R4 and exchanges data with LIS, PACS, pharmacies and external systems through an API. It includes medication reconciliation, interaction alerts, and risk and adherence screening. The physician signs in from the browser, with no install; the site says the record is free for them. ETER is part of NVIDIA Inception and was accelerated by Emprelatam.'
+    },
+    catalog: [
+      {
+        name: { es: 'Expediente clínico longitudinal', en: 'Longitudinal clinical record' },
+        description: {
+          es: 'Diagnósticos, medicación, laboratorio, imagen y notas en una sola vista, actualizada en cada punto de atención. Incluye notas clínicas, agenda, cobros y la opción de compartir el expediente.',
+          en: 'Diagnoses, medication, labs, imaging and notes in a single view, updated at each point of care. It includes clinical notes, scheduling, billing and the option to share the record.'
+        }
+      },
+      {
+        name: { es: 'Interoperabilidad FHIR', en: 'FHIR interoperability' },
+        description: {
+          es: 'HL7 FHIR R4 desde el origen, con API REST en JSON. Recursos como Patient, Observation, Condition, MedicationRequest, DiagnosticReport, Encounter, AllergyIntolerance y Procedure.',
+          en: 'HL7 FHIR R4 from the start, with a REST API in JSON. Resources include Patient, Observation, Condition, MedicationRequest, DiagnosticReport, Encounter, AllergyIntolerance and Procedure.'
+        }
+      },
+      {
+        name: { es: 'Soporte a la decisión clínica', en: 'Clinical decision support' },
+        description: {
+          es: 'Conciliación medicamentosa, alertas de interacción farmacológica y tamizaje de riesgo y adherencia.',
+          en: 'Medication reconciliation, drug-interaction alerts, and risk and adherence screening.'
+        }
+      },
+      {
+        name: { es: 'Laboratorio, imagen y farmacia', en: 'Labs, imaging and pharmacy' },
+        description: {
+          es: 'Los resultados llegan al expediente del paciente, con trazabilidad de cada entrega y menos estudios repetidos.',
+          en: 'Results land in the patient record, with traceability of each delivery and fewer repeated studies.'
+        }
+      },
+      {
+        name: { es: 'Interfaces de médico y paciente', en: 'Physician and patient interfaces' },
+        description: {
+          es: 'El médico entra en pro.eterapp.com y el paciente en mi.eterapp.com, con huella, rostro o PIN del dispositivo. El paciente consulta expediente, estudios, prescripciones y citas, y gestiona quién puede verlos.',
+          en: 'The physician signs in at pro.eterapp.com and the patient at mi.eterapp.com, with the device fingerprint, face or PIN. The patient views the record, studies, prescriptions and appointments, and manages who can see them.'
+        }
+      }
+    ],
+    contact: {
+      person: 'Germán González',
+      role: 'CEO',
+      website: 'https://eterapp.com/',
+      email: 'founders@eterapp.com',
+      phone: '+52 222 142 8367'
+    }
+  },
+  {
     slug: 'fifty-fifty-card',
     verified: true,
     name: 'Fifty Fifty Card',
@@ -547,6 +624,7 @@ export const companies: readonly Company[] = [
       es: 'Membresía para reservar en restaurantes de Puebla y la Ciudad de México con 50% de descuento en alimentos.',
       en: 'Membership to book restaurants in Puebla and Mexico City with 50% off food.'
     },
+    industries: ['retailtech'],
     problem: {
       es: 'En horarios de menor demanda las mesas se quedan vacías y el restaurante sigue cargando sus gastos fijos. Prefiere una mesa ocupada que una vacía.',
       en: 'In lower-demand hours tables stay empty while the restaurant still carries its fixed costs. It would rather have an occupied table than an empty one.'
@@ -595,7 +673,7 @@ export const companies: readonly Company[] = [
       es: 'Consultoría, capacitación, eventos, software y comunidad para clubes, gimnasios y academias.',
       en: 'Consulting, training, events, software, and community for clubs, gyms, and academies.'
     },
-    industries: ['sportstech', 'software'],
+    industries: ['sportstech'],
     problem: {
       es: 'La mayoría de los clubes se administran desde la pasión por el deporte, no desde la gestión. Se van los socios, las ventas dependen del boca a boca y casi todo el ingreso sale de la cuota mensual.',
       en: 'Most clubs are run from a love of the sport, not from management. Members leave, sales depend on word of mouth, and almost all the income comes from the monthly fee.'
@@ -1364,7 +1442,7 @@ export const companies: readonly Company[] = [
       es: 'Tarjeta de lealtad digital para cafeterías, restaurantes y cadenas: el cliente la guarda en Apple Wallet o Google Wallet, sin descargar una app.',
       en: 'Digital loyalty card for cafés, restaurants and chains: the customer keeps it in Apple Wallet or Google Wallet, with no app to download.'
     },
-    industries: ['software'],
+    industries: ['retailtech'],
     problem: {
       es: 'La tarjeta de papel se pierde o llega llena de sellos que nadie registró. Una app de puntos pide una descarga que casi nadie hace. El negocio no sabe quién dejó de venir, y las promociones salen sin medir si alguien regresó por ellas.',
       en: 'A paper card gets lost or comes back full of stamps nobody recorded. A points app asks for a download almost nobody makes. The business does not know who stopped coming, and promotions go out without measuring whether anyone came back for them.'
@@ -1416,6 +1494,8 @@ export const companies: readonly Company[] = [
       }
     ],
     contact: {
+      person: 'Gabriela Soria Marroquín',
+      role: 'COO',
       website: 'https://luyoa.com/',
       email: 'hello@luyoa.com',
       phone: '+52 55 1837 1026'
@@ -1745,7 +1825,7 @@ export const companies: readonly Company[] = [
       es: 'Ecosistema phygital donde las empresas se conectan, venden, compran y aprenden después del evento.',
       en: 'Phygital ecosystem where companies connect, sell, buy and learn after the event ends.'
     },
-    industries: ['software'],
+    industries: ['eventtech'],
     problem: {
       es: 'El siguiente cliente, proveedor o socio ya está en el mercado, pero el contacto vive en tarjetas, grupos de WhatsApp y cafés pendientes. Un congreso dura unos días y lo que se habló ahí se pierde cuando termina.',
       en: 'The next customer, supplier or partner is already in the market, but the contact lives on business cards, WhatsApp groups and coffees that never happen. A congress lasts a few days, and what was discussed there is lost when it ends.'
@@ -1925,6 +2005,78 @@ export const companies: readonly Company[] = [
     contact: {
       website: 'https://nutriiapp.com.mx',
       email: 'hola@nutriiapp.com.mx'
+    }
+  },
+  {
+    slug: 'nyza',
+    verified: false,
+    name: 'NYZA Salud',
+    logo: '/empresas/nyza.webp',
+    logoInk: true,
+    region: {
+      es: 'México',
+      en: 'Mexico'
+    },
+    shortDescription: {
+      es: 'Directorio de médicos verificados en México, con agenda, expediente clínico, recetas y app para el paciente.',
+      en: 'Directory of verified physicians in Mexico, with scheduling, clinical records, prescriptions and a patient app.'
+    },
+    industries: ['healthtech'],
+    problem: {
+      es: 'Al buscar un especialista, el paciente no tiene cómo saber si la cédula es válida. Del lado del médico, la agenda, el expediente, la receta y el cobro suelen vivir en herramientas distintas.',
+      en: 'When looking for a specialist, the patient has no way to know whether the professional license is valid. On the physician’s side, scheduling, the record, the prescription and billing often live in separate tools.'
+    },
+    solution: {
+      es: 'NYZA conecta pacientes con médicos cuya cédula se valida en el Registro Nacional de Profesionistas de la SEP, y revisa títulos y certificaciones antes de publicar el perfil. El paciente busca por especialidad y ubicación, agenda en línea o por WhatsApp y consulta historial y recetas. El médico registra su perfil, verifica la cédula y atiende con expediente clínico alineado a la NOM-004-SSA3-2012, recetas electrónicas, agenda, cobros y un bot de WhatsApp. El sitio de Quiénes somos reporta 677+ médicos verificados, 56 especialidades y cobertura en los 32 estados. NYZA no presta el servicio médico: cada médico responde por su práctica.',
+      en: 'NYZA connects patients with physicians whose professional license is checked in the SEP National Registry of Professionals, and reviews degrees and certifications before publishing the profile. The patient searches by specialty and location, books online or over WhatsApp, and views history and prescriptions. The physician registers a profile, verifies the license and practices with a clinical record aligned to NOM-004-SSA3-2012, electronic prescriptions, scheduling, billing and a WhatsApp bot. The About page reports 677+ verified physicians, 56 specialties and coverage in all 32 states. NYZA does not provide medical care: each physician is responsible for their practice.'
+    },
+    catalog: [
+      {
+        name: { es: 'Directorio médico verificado', en: 'Verified physician directory' },
+        description: {
+          es: 'Búsqueda por especialidad y ubicación. Cada perfil publicado pasó la validación de cédula, títulos y documentos. El directorio muestra precio, horario y ubicación del consultorio.',
+          en: 'Search by specialty and location. Each published profile passed license, degree and document checks. The directory shows price, hours and clinic location.'
+        }
+      },
+      {
+        name: { es: 'Agenda y WhatsApp', en: 'Scheduling and WhatsApp' },
+        description: {
+          es: 'El paciente agenda 24/7 y puede contactar al médico por WhatsApp. Hay recordatorios de cita por WhatsApp, SMS o notificación.',
+          en: 'The patient books 24/7 and can contact the physician over WhatsApp. Appointment reminders go out by WhatsApp, SMS or notification.'
+        }
+      },
+      {
+        name: { es: 'Expediente, recetas y cobros', en: 'Records, prescriptions and billing' },
+        description: {
+          es: 'Para el médico: expediente clínico digital, recetas electrónicas en PDF con QR de verificación, agenda, caja, cirugías, reportes y motor financiero. El registro no tiene costo.',
+          en: 'For the physician: digital clinical record, electronic prescriptions as a PDF with a verification QR, scheduling, cash desk, surgeries, reports and a billing engine. Registration is free.'
+        }
+      },
+      {
+        name: { es: 'NYZA Paciente', en: 'NYZA Paciente' },
+        description: {
+          es: 'App para iOS y Android. El paciente lleva citas, recetas, expediente, estudios, glucosa, presión y recordatorios de medicinas, tenga o no médico en NYZA. No sustituye la atención médica.',
+          en: 'iOS and Android app. The patient keeps appointments, prescriptions, the record, studies, glucose, blood pressure and medication reminders, with or without a NYZA physician. It does not replace medical care.'
+        }
+      },
+      {
+        name: { es: 'Asistente NYZA', en: 'NYZA assistant' },
+        description: {
+          es: 'Orienta al paciente hacia el especialista según el malestar que describe. El sitio aclara que orienta y no diagnostica; en una emergencia indica llamar al 911.',
+          en: 'Guides the patient toward a specialist from the complaint they describe. The site states that it guides and does not diagnose; in an emergency it says to call 911.'
+        }
+      },
+      {
+        name: { es: 'Paquetes quirúrgicos', en: 'Surgical packages' },
+        description: {
+          es: 'Compara precios y servicios de cirugías publicadas por médicos verificados.',
+          en: 'Compares prices and services of surgeries published by verified physicians.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://www.nyzasalud.com/',
+      email: 'contacto@nyzasalud.com'
     }
   },
   {
