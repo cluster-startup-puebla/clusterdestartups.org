@@ -5,6 +5,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/modules/cores/i18n/src/config/routing";
 import { routing } from "@/modules/cores/i18n/src/config/routing";
 import { buildMetadata } from "@/modules/cores/site/src/services/page-metadata";
+import { shareImageFor } from "@/modules/features/blog/src/services/share-image";
 import { SITE_URL } from "@/modules/cores/site/src/config/site";
 import { Badge, CompanyLogo, VerifiedMark } from "@/modules/shared/ui/src/components";
 import { companies, companyKind, companyPath, getCompany, localize, STARTUP_INDUSTRIES, type Company } from "@/data/companies";
@@ -39,7 +40,7 @@ export async function generateMetadata({
     description: company.solution
       ? localize(company.solution, locale)
       : `${company.name} · ${SITE_URL}`,
-    images: company.logo ? [{ url: company.logo, alt: company.name }] : undefined,
+    images: company.logo ? [shareImageFor(company.logo, company.name)] : undefined,
   });
 }
 

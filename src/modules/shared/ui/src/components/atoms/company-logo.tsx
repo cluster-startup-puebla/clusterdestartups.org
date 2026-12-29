@@ -1,7 +1,3 @@
-"use client";
-
-import { useTheme } from "@/modules/cores/theme/src/hooks/use-theme";
-
 interface CompanyLogoProps {
   name: string;
   logo?: string;
@@ -12,20 +8,13 @@ interface CompanyLogoProps {
 }
 
 export function CompanyLogo({ name, logo, className = "size-14", dark = false, ink = false }: CompanyLogoProps) {
-  const { theme, mounted } = useTheme();
-
   if (logo) {
-    const filter =
-      mounted && dark && theme !== "dark"
-        ? "brightness(0)"
-        : mounted && ink && theme === "dark"
-          ? "invert(1) hue-rotate(180deg)"
-          : "none";
+    const tone = dark ? "company-logo-dark" : ink ? "company-logo-ink" : "";
 
     return (
-      <span className={`${className} flex items-center justify-center rounded-md p-1.5`}>
+      <span className={`${className} ${tone} flex items-center justify-center rounded-md p-1.5`}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={logo} alt={name} loading="lazy" className="h-full w-full object-contain" style={{ filter }} />
+        <img src={logo} alt={name} loading="lazy" className="h-full w-full object-contain" />
       </span>
     );
   }

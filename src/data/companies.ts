@@ -84,6 +84,8 @@ export type Company = {
    * Sin logo, la ficha cae en un recurso tipográfico con el nombre.
    * Conviene subirlos monocromos o con fondo transparente: el mundo es
    * oscuro y un PNG con fondo blanco se ve como recuadro pegado.
+   * Recortar al ras de la tinta: un wordmark centrado en un lienzo
+   * cuadrado se ve chico en la fila del directorio.
    */
   logo?: string;
   /**
@@ -524,7 +526,7 @@ export const companies: readonly Company[] = [
   },
   {
     slug: 'deep-axiom',
-    verified: false,
+    verified: true,
     name: 'Deep Axiom',
     logo: '/empresas/deep-axiom.webp',
     logoInk: true,
@@ -1061,7 +1063,7 @@ export const companies: readonly Company[] = [
   },
   {
     slug: 'fytic',
-    verified: false,
+    verified: true,
     name: 'FyTic',
     logo: '/empresas/fytic.webp',
     logoDark: true,
@@ -2039,7 +2041,7 @@ export const companies: readonly Company[] = [
   },
   {
     slug: 'microin',
-    verified: false,
+    verified: true,
     name: 'MicroIN',
     logo: '/empresas/microin.webp',
     region: {
@@ -2103,7 +2105,7 @@ export const companies: readonly Company[] = [
     ],
     contact: {
       person: 'Victoria Conde',
-      role: 'CSO',
+      role: 'CEO y cofundadora',
       website: 'https://microinbio.com/home/',
       email: 'victoriaconde@microinbio.com'
     }
@@ -2445,7 +2447,7 @@ export const companies: readonly Company[] = [
   },
   {
     slug: 'nutriiapp',
-    verified: false,
+    verified: true,
     name: 'NutriiApp',
     logo: '/empresas/nutriiapp.webp',
     logoMark: '/empresas/nutriiapp-mark.webp',

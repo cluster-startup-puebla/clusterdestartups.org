@@ -26,7 +26,8 @@ export function shareImageFor(src: string | undefined, alt: string): ShareImage 
     };
   }
 
-  if (!src.endsWith(".webp")) {
+  const ext = path.extname(src).toLowerCase();
+  if (ext !== ".webp" && ext !== ".svg") {
     return {
       url: `${SITE_URL}${src}`,
       alt,
@@ -36,7 +37,7 @@ export function shareImageFor(src: string | undefined, alt: string): ShareImage 
     };
   }
 
-  const jpgSrc = `/og/${path.basename(src, ".webp")}.jpg`;
+  const jpgSrc = `/og/${path.basename(src, ext)}.jpg`;
   const file = path.join(process.cwd(), "public", jpgSrc);
   if (!fs.existsSync(file)) {
     throw new Error(

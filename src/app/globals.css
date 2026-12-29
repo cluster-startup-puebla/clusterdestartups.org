@@ -317,6 +317,17 @@ html[data-cookies="set"] .cookie-banner {
     stroke: var(--on-accent);
   }
 
+  /* Logo claro sobre transparente: en claro se pinta negro para que no se pierda. */
+  .company-logo-dark img {
+    filter: brightness(0);
+  }
+  [data-theme="dark"] .company-logo-dark img {
+    filter: none;
+  }
+  [data-theme="dark"] .company-logo-ink img {
+    filter: invert(1) hue-rotate(180deg);
+  }
+
   /* Ficha todavía sin confirmar. Sin relleno de marca, para que no compita con el sello rosa. */
   .org-chart {
     display: flex;
