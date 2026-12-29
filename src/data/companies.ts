@@ -1066,73 +1066,63 @@ export const companies: readonly Company[] = [
     verified: true,
     name: 'FyTic',
     logo: '/empresas/fytic.webp',
-    logoDark: true,
+    logoInk: true,
     region: {
       es: 'Monterrey y Ciudad de México, México',
       en: 'Monterrey and Mexico City, Mexico'
     },
     shortDescription: {
-      es: 'Software de gestión legal con IA para despachos y áreas legales: expedientes, plazos e investigación con cita.',
-      en: 'Legal management software with AI for firms and legal teams: case files, deadlines and cited research.'
+      es: 'Sistema operativo LegalOps para equipos legales: expedientes, biblioteca jurídica, agentes y plazos en una memoria compartida.',
+      en: 'LegalOps operating system for legal teams: case files, a legal library, agents and deadlines in shared memory.'
     },
     industries: ['legaltech'],
     problem: {
-      es: 'En el despacho el avance de un asunto vive en chats, plazos en la cabeza de alguien y la investigación jurídica se va en horas de búsqueda. Si el responsable no está, el expediente se detiene y el cliente llama para preguntar en qué va.',
-      en: 'In a firm, the progress of a matter lives in chats, deadlines sit in someone’s head and legal research takes hours of searching. If the person in charge is away, the file stops and the client calls to ask where it stands.'
+      es: 'En Latinoamérica, la adopción de inteligencia artificial en los equipos legales se triplicó, pero al utilizar herramientas genéricas a ciegas y sin control operativo, los errores legales crecieron un 700% en solo un año. Esta operación fragmentada deja el contexto, los criterios y los plazos atrapados en chats individuales o en la mente de cada abogado. Como resultado, los despachos y áreas jurídicas operan con nula transparencia sobre sus procesos: cuando un abogado se marcha o cambia de área, el conocimiento se pierde con él; las reformas pasan desapercibidas, el talento senior desperdicia tiempo en tareas operativas y una sola falla de seguimiento en un expediente puede detonar multas regulatorias superiores a los $70,000 MXN.',
+      en: 'In Latin America, AI adoption in legal teams tripled, but using generic tools blindly and without operational control, legal errors grew 700% in just one year. This fragmented operation leaves context, criteria and deadlines trapped in individual chats or in each lawyer’s head. As a result, firms and legal departments operate with no transparency over their processes: when a lawyer leaves or changes area, the knowledge leaves with them; reforms go unnoticed, senior talent wastes time on operational tasks, and a single follow-up failure on a file can trigger regulatory fines above $70,000 MXN.'
     },
     solution: {
-      es: 'FyTic reúne expedientes, plazos, investigación y contratos para equipos legales en México y LATAM. Cada asunto tiene línea de tiempo, responsables y documentos. La investigación consulta más de 50,000 fuentes, entre ellas SCJN, DOF y jurisprudencia, y cita el documento original. Sus términos describen la plataforma como versión alpha, en prueba con usuarios reales.',
-      en: 'FyTic brings case files, deadlines, research and contracts together for legal teams in Mexico and LATAM. Each matter has a timeline, owners and documents. Research searches more than 50,000 sources, including SCJN, DOF and case law, and cites the original document. Their terms describe the platform as an alpha version, in trial with real users.'
+      es: 'FyTic es el sistema operativo para equipos legales en Latinoamérica que combina tecnología con la metodología de LegalOps para acompañar a las organizaciones en la eliminación de sus cuellos de botella. En un espacio seguro con cifrado bancario, centraliza los expedientes, una biblioteca legal con más de 50,000 documentos actualizados, agentes configurables y el control de plazos en una sola memoria contextual compartida. Así, el equipo conserva la estrategia mientras FyTic automatiza la operación con trazabilidad total: cuando un abogado se va, el conocimiento permanece, las fallas operativas desaparecen y cada organización gana entre un 10% y 25% de tiempo por expediente.',
+      en: 'FyTic is the operating system for legal teams in Latin America that combines technology with the LegalOps methodology to help organizations eliminate their bottlenecks. In a secure space with bank-grade encryption, it centralizes case files, a legal library with more than 50,000 updated documents, configurable agents and deadline control in a single shared contextual memory. The team keeps the strategy while FyTic automates operations with full traceability: when a lawyer leaves, the knowledge stays, operational failures disappear, and each organization gains between 10% and 25% of time per file.'
     },
     catalog: [
       {
         name: {
-          es: 'Expedientes y plazos',
-          en: 'Case files and deadlines'
+          es: 'Plataforma SaaS de Operaciones Legales (LegalTech)',
+          en: 'Legal Operations SaaS Platform (LegalTech)'
         },
         description: {
-          es: 'Línea de tiempo por asunto, responsables, documentos y plazos con alerta. El Boletín Judicial se conecta en los planes Pro y Firm. Roles, permisos y bitácora quedan visibles para el equipo.',
-          en: 'A timeline per matter, owners, documents and deadlines with alerts. The Judicial Bulletin connects on the Pro and Firm plans. Roles, permissions and the activity log stay visible to the team.'
+          es: 'Suscripción mensual por usuario (en planes Practice, Pro y Firm) a un sistema operativo integral para despachos y áreas jurídicas que centraliza expedientes, automatización con IA, firmas electrónicas y control de plazos.',
+          en: 'Monthly per-user subscription (Practice, Pro and Firm plans) to an end-to-end operating system for firms and legal departments that centralizes case files, AI automation, electronic signatures and deadline control.'
         }
       },
       {
         name: {
-          es: 'Investigación con cita',
-          en: 'Cited research'
+          es: 'Implementación y Acompañamiento LegalOps',
+          en: 'LegalOps Implementation and Support'
         },
         description: {
-          es: 'Consulta jurisprudencia, leyes y los archivos del despacho. Cada respuesta cita la fuente exacta para revisar el documento original. El sitio reporta más de 50,000 fuentes jurídicas verificadas.',
-          en: 'Search case law, statutes and the firm’s own files. Each answer cites the exact source so the original document can be checked. The site reports more than 50,000 verified legal sources.'
+          es: 'Servicio de consultoría y despliegue estratégico en el que FyTic acompaña directamente a los equipos legales para mapear sus procesos, eliminar cuellos de botella y adoptar la metodología LegalOps sin frenar su operación diaria.',
+          en: 'Consulting and strategic rollout in which FyTic works directly with legal teams to map their processes, eliminate bottlenecks and adopt the LegalOps methodology without stopping daily operations.'
         }
       },
       {
         name: {
-          es: 'Contratos, firma y portal',
-          en: 'Contracts, signature and portal'
+          es: 'Certificación y Educación Ejecutiva (FyTic Legal Ops Certification)',
+          en: 'Certification and Executive Education (FyTic Legal Ops Certification)'
         },
         description: {
-          es: 'Plantillas, versiones y firma electrónica, más un portal para que el cliente vea el avance y los documentos compartidos. Las automatizaciones y agentes se configuran por cliente o asunto.',
-          en: 'Templates, versions and electronic signature, plus a portal so the client can see progress and shared documents. Automations and agents are set per client or matter.'
+          es: 'Programas de capacitación intensiva, cursos y clases magistrales enfocados en enseñar a abogados y líderes jurídicos a estructurar operaciones rentables, gestionar riesgos y aplicar inteligencia artificial con estándares institucionales.',
+          en: 'Intensive training programs, courses and masterclasses focused on teaching lawyers and legal leaders to structure profitable operations, manage risk and apply artificial intelligence with institutional standards.'
         }
       },
       {
         name: {
-          es: 'Planes',
-          en: 'Plans'
+          es: 'Comunidad y Red de Abogados FyTic',
+          en: 'FyTic Lawyer Community and Network'
         },
         description: {
-          es: 'Se paga por usuario al mes, en dólares. Individual: Starter $27, Practice $113, Pro $176 y Firm $243. En paquete, con mínimo de usuarios: Starter $24 (5), Practice $99 (10), Pro $149 (15) y Firm $199 (20). Todos incluyen investigación con IA, línea de tiempo, contratos y plantillas.',
-          en: 'Billed per user per month, in dollars. Individual: Starter $27, Practice $113, Pro $176 and Firm $243. In a package, with a minimum number of users: Starter $24 (5), Practice $99 (10), Pro $149 (15) and Firm $199 (20). Every plan includes AI research, a timeline, contracts and templates.'
-        }
-      },
-      {
-        name: {
-          es: 'FyTic Legal Ops Certification',
-          en: 'FyTic Legal Ops Certification'
-        },
-        description: {
-          es: 'Certificación del 18 al 22 de enero de 2027, impartida por Luis Joao Vallejo. Precio regular $2,499 MXN, IVA incluido. El temario cubre diagnóstico operativo, equipo, plazos, tecnología aplicada al litigio y rentabilidad.',
-          en: 'Certification from 18 to 22 January 2027, taught by Luis Joao Vallejo. Regular price $2,499 MXN, tax included. The syllabus covers operational diagnosis, the team, deadlines, technology applied to litigation and profitability.'
+          es: 'Membresía y ecosistema profesional de más de 250 abogados con acceso a ponencias mensuales, foros prácticos, directorio de firmas y alianzas estratégicas con consultores LegalOps y organizaciones del sector.',
+          en: 'Membership and professional ecosystem of more than 250 lawyers with access to monthly talks, practical forums, a firm directory and strategic alliances with LegalOps consultants and sector organizations.'
         }
       }
     ],
