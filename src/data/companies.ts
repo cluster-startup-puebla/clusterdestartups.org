@@ -466,6 +466,122 @@ export const companies: readonly Company[] = [
     }
   },
   {
+    slug: 'cultivos-yoltic',
+    verified: false,
+    name: 'Cultivos YōlTic',
+    logo: '/empresas/cultivos-yoltic.webp',
+    region: {
+      es: 'Puebla, México',
+      en: 'Puebla, Mexico'
+    },
+    shortDescription: {
+      es: 'Agricultura de precisión nacida en Puebla: salud y agua del cultivo, diagnóstico de plagas y alertas de clima.',
+      en: 'Precision agriculture born in Puebla: crop health and water, pest diagnosis and climate alerts.'
+    },
+    industries: ['agtech'],
+    problem: {
+      es: 'El productor necesita ver a tiempo si el cultivo está sano, si le falta agua o si viene una helada o una sequía. Sin esa lectura, la plaga y el clima pegan cuando ya hay poco margen para actuar.',
+      en: 'The grower needs to see in time whether the crop is healthy, short of water, or facing frost or drought. Without that reading, pests and weather hit when there is little room left to act.'
+    },
+    solution: {
+      es: 'Cultivos YōlTic se presenta como una iniciativa nacida en Puebla para democratizar la agricultura de precisión. El sitio describe monitoreo semanal de la salud y el agua del cultivo, diagnóstico de plagas a partir de una foto, alertas de heladas o sequías, una bitácora de tareas y una herramienta de tendencia a 30 días. El sitio también reporta el Premio a la Innovación Mexicana en InnovaFest Mérida.',
+      en: 'Cultivos YōlTic presents itself as an initiative born in Puebla to make precision agriculture more accessible. The site describes weekly monitoring of crop health and water, pest diagnosis from a photo, frost or drought alerts, a task log and a 30-day trend tool. The site also reports the Mexican Innovation Award at InnovaFest Mérida.'
+    },
+    catalog: [
+      {
+        name: { es: 'Monitoreo de salud y agua', en: 'Health and water monitoring' },
+        description: {
+          es: 'Revisión semanal de la salud y el agua de los cultivos, con consejos sencillos para proteger la cosecha.',
+          en: 'Weekly review of crop health and water, with plain advice to protect the harvest.'
+        }
+      },
+      {
+        name: { es: 'Diagnóstico de plagas', en: 'Pest diagnosis' },
+        description: {
+          es: 'El productor toma una foto de la planta y recibe un diagnóstico. El sitio indica que la IA también mide la severidad en la parcela.',
+          en: 'The grower takes a photo of the plant and receives a diagnosis. The site says the AI also measures severity in the plot.'
+        }
+      },
+      {
+        name: { es: 'Alertas de clima', en: 'Climate alerts' },
+        description: {
+          es: 'Avisos personalizados de heladas o sequías antes de que golpeen el cultivo.',
+          en: 'Personalized frost or drought alerts before they hit the crop.'
+        }
+      },
+      {
+        name: { es: 'Bitácora y tendencia', en: 'Log and trend' },
+        description: {
+          es: 'La IA organiza las tareas del campo. La herramienta Tendencia proyecta la parcela a 30 días y la compara con años anteriores.',
+          en: 'The AI organizes field tasks. The Tendencia tool projects the plot 30 days ahead and compares it with previous years.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://cultivosyoltic.com/',
+      phone: '+52 221 227 0045'
+    }
+  },
+  {
+    slug: 'deep-axiom',
+    verified: false,
+    name: 'Deep Axiom',
+    logo: '/empresas/deep-axiom.webp',
+    logoInk: true,
+    region: {
+      es: 'Puebla, México',
+      en: 'Puebla, Mexico'
+    },
+    shortDescription: {
+      es: 'AURA, runtime de código abierto para IA en tiempo real: pide permiso antes de actuar y deja cada acción sellada.',
+      en: 'AURA, an open-source runtime for real-time AI: it asks permission before acting and seals every action.'
+    },
+    industries: ['software'],
+    problem: {
+      es: 'La IA ya puede actuar sobre los sistemas de una empresa. Lo difícil es confiar en lo que hizo cuando nadie estaba mirando, y responder por cada acción importante.',
+      en: 'AI can already act on a company’s systems. The hard part is trusting what it did while nobody was watching, and answering for every important action.'
+    },
+    solution: {
+      es: 'Deep Axiom construye y mantiene AURA, un runtime de código abierto para IA en tiempo real. AURA conecta la IA con la API, la base de datos o los servidores MCP que la organización ya usa, responde en tiempo real y detiene las acciones importantes hasta que una persona las aprueba. Cada acción queda en un registro encadenado que se puede verificar sin la empresa. El sitio indica que está hecho en Puebla, que el motor es gratis y que la versión publicada es la 0.3.0, todavía pre-1.0.',
+      en: 'Deep Axiom builds and maintains AURA, an open-source runtime for real-time AI. AURA connects AI to the API, database or MCP servers an organization already uses, answers in real time and stops important actions until a person approves them. Every action goes into a chained record that can be verified without the company. The site says it is built in Puebla, that the engine is free and that the published version is 0.3.0, still pre-1.0.'
+    },
+    catalog: [
+      {
+        name: { es: 'AURA', en: 'AURA' },
+        description: {
+          es: 'Un archivo de 18.6 MB con motor, panel y registro. Corre en Linux, macOS y Windows, sin cuenta ni nube. El motor es AGPL-3.0; la especificación y los SDKs de Python y Node son Apache-2.0.',
+          en: 'An 18.6 MB file with the engine, control plane and ledger. It runs on Linux, macOS and Windows, with no account or cloud. The engine is AGPL-3.0; the spec and the Python and Node SDKs are Apache-2.0.'
+        }
+      },
+      {
+        name: { es: 'Studio', en: 'Studio' },
+        description: {
+          es: 'Viene dentro del mismo archivo. Permite armar un flujo en un lienzo o describirlo, verlo correr en vivo, aprobar lo que importa y verificar lo que hizo.',
+          en: 'It ships inside the same file. A flow can be built on a canvas or described, watched live, approved where it matters and checked after it runs.'
+        }
+      },
+      {
+        name: { es: 'Licencia comercial', en: 'Commercial license' },
+        description: {
+          es: 'Para quien necesita términos distintos a la AGPL: modificar el motor sin publicar el código, integrarlo en un producto y acompañamiento del equipo.',
+          en: 'For anyone who needs terms other than the AGPL: modify the engine without publishing the code, embed it in a product and get support from the team.'
+        }
+      },
+      {
+        name: { es: 'Servicios', en: 'Services' },
+        description: {
+          es: 'El equipo que escribió el motor lleva un proyecto del levantamiento a producción: plataformas web, apps móviles, logística en vivo e IA sobre los sistemas que ya existen. El sitio indica que la primera conversación es gratis.',
+          en: 'The team that wrote the engine takes a project from discovery to production: web platforms, mobile apps, live logistics and AI over existing systems. The site says the first conversation is free.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://deepaxiom.com/es/',
+      email: 'info@deepaxiom.com'
+    }
+  },
+
+  {
     slug: 'empowershe',
     verified: true,
     name: 'EmpowerShe',
@@ -537,6 +653,68 @@ export const companies: readonly Company[] = [
       email: 'empower.shee@gmail.com'
     }
   },
+  {
+    slug: 'earth-iot',
+    verified: false,
+    name: 'EARTH IoT',
+    logo: '/empresas/earth-iot.webp',
+    logoDark: true,
+    region: {
+      es: 'México',
+      en: 'Mexico'
+    },
+    shortDescription: {
+      es: 'Estaciones de monitoreo de suelo y clima para que productores, asesores y comunidades rieguen y manejen el cultivo a tiempo.',
+      en: 'Soil and climate monitoring stations so growers, advisors and communities can irrigate and manage the crop on time.'
+    },
+    industries: ['agtech'],
+    problem: {
+      es: 'Sin ver la humedad del suelo ni el clima de la parcela, el riego y el manejo se deciden a destiempo. El exceso de agua lava nutrientes, y una helada o un golpe de calor se anticipan tarde.',
+      en: 'Without seeing soil moisture or the climate of the plot, irrigation and crop management are decided late. Excess water washes nutrients away, and frost or heat is noticed too late.'
+    },
+    solution: {
+      es: 'EARTH IoT instala estaciones con sensores de suelo y clima y envía los datos a Don Asesor, donde se convierten en recomendaciones de riego, fertilización y alertas. El sitio reporta más de 3,800 productores atendidos, presencia en 8 estados y 10 años en tecnología agrícola. También abre la convocatoria Tierra Digna para expandir una red de monitoreo agronómico comunitario.',
+      en: 'EARTH IoT installs stations with soil and climate sensors and sends the data to Don Asesor, where it becomes irrigation advice, fertilization guidance and alerts. The site reports more than 3,800 growers served, a presence in 8 states and 10 years in agricultural technology. It also opens the Tierra Digna call to expand a community agronomic monitoring network.'
+    },
+    catalog: [
+      {
+        name: { es: 'Estación Básica', en: 'Basic station' },
+        description: {
+          es: 'Uso general en campo o bajo cubierta. Mide temperatura, humedad, luz y presión.',
+          en: 'General use in the field or under cover. It measures temperature, humidity, light and pressure.'
+        }
+      },
+      {
+        name: { es: 'Estación Profesional de invernadero', en: 'Professional greenhouse station' },
+        description: {
+          es: 'Ambiente, planta y suelo para manejar ventilas, riego y enfermedades. Incluye CO₂, humedad en hoja y humedad del suelo.',
+          en: 'Air, plant and soil readings to manage vents, irrigation and disease. It includes CO₂, leaf wetness and soil moisture.'
+        }
+      },
+      {
+        name: { es: 'Estación Profesional de campo abierto', en: 'Professional open-field station' },
+        description: {
+          es: 'Clima completo de la parcela y demanda de agua del cultivo. Incluye viento, lluvia, radiación y ETo.',
+          en: 'Full plot climate and crop water demand. It includes wind, rain, radiation and ETo.'
+        }
+      },
+      {
+        name: { es: 'Don Asesor', en: 'Don Asesor' },
+        description: {
+          es: 'Los datos de la estación llegan ordenados por día y variable, con acompañamiento para leerlos y relacionarlos con el riego y el manejo.',
+          en: 'Station data arrives organized by day and variable, with support to read it and relate it to irrigation and crop management.'
+        }
+      }
+    ],
+    contact: {
+      person: 'Ángeles Marcial Mejía',
+      role: 'Cofundadora',
+      website: 'https://www.earth-iot.com/',
+      email: 'contacto@earth-iot.com',
+      phone: '+52 228 860 1113'
+    }
+  },
+
   {
     slug: 'eter',
     verified: false,
@@ -1092,6 +1270,70 @@ export const companies: readonly Company[] = [
     }
   },
   {
+    slug: 'help-ai',
+    verified: false,
+    name: 'Help AI',
+    logo: '/empresas/help-ai.webp',
+    logoInk: true,
+    region: {
+      es: 'Puebla, México',
+      en: 'Puebla, Mexico'
+    },
+    location: {
+      address: 'Calzada Zavaleta #1108, Torre Alfa, Int. 1302-B, Santa Cruz Buena Vista, Puebla, Pue. 72150',
+      lat: 19.062850,
+      lng: -98.250369,
+    },
+    shortDescription: {
+      es: 'Agentes de IA para lo legal y lo fiscal de México, con legislación federal y de los 32 estados.',
+      en: 'AI agents for Mexican legal and tax work, covering federal law and the laws of all 32 states.'
+    },
+    industries: ['legaltech', 'taxtech'],
+    problem: {
+      es: 'Abogados, contadores y fiscalistas pierden semanas en investigar y preparar asuntos con la legislación federal y estatal. Una herramienta genérica no cita el fundamento mexicano que el asunto necesita.',
+      en: 'Lawyers, accountants and tax advisors spend weeks researching and preparing matters under federal and state law. A generic tool does not cite the Mexican basis the matter needs.'
+    },
+    solution: {
+      es: 'Help AI ofrece más de 30 agentes especializados, cada uno enfocado en una materia legal o fiscal de México. El usuario recibe una base de trabajo con su fundamento para revisarla. El sitio describe planes desde $499 + IVA al mes, una prueba de 3 días y operación pensada para confidencialidad, con buenas prácticas de ISO 42001.',
+      en: 'Help AI offers more than 30 specialized agents, each focused on a Mexican legal or tax subject. The user receives a working draft with its basis to review. The site describes plans from $499 + VAT a month, a 3-day trial and an operation designed for confidentiality, following ISO 42001 practices.'
+    },
+    catalog: [
+      {
+        name: { es: 'Agentes especializados', en: 'Specialized agents' },
+        description: {
+          es: 'Más de 30 agentes para materias como jurídico, fiscal, aduanero, notarial, laboral y civil. Cada uno consulta legislación federal y estatal.',
+          en: 'More than 30 agents for subjects such as legal, tax, customs, notarial, labor and civil matters. Each one consults federal and state law.'
+        }
+      },
+      {
+        name: { es: 'Plan Estándar', en: 'Standard plan' },
+        description: {
+          es: '$499 MXN al mes + IVA, con 4.5 millones de tokens, un usuario y acceso a agentes especializados. Incluye prueba de 3 días.',
+          en: '$499 MXN a month + VAT, with 4.5 million tokens, one user and access to specialized agents. It includes a 3-day trial.'
+        }
+      },
+      {
+        name: { es: 'Plan Plus', en: 'Plus plan' },
+        description: {
+          es: '$999 MXN al mes + IVA, con 21 millones de tokens y acceso a agentes especializados y avanzados.',
+          en: '$999 MXN a month + VAT, with 21 million tokens and access to specialized and advanced agents.'
+        }
+      },
+      {
+        name: { es: 'Plan Premium', en: 'Premium plan' },
+        description: {
+          es: '$1,999 MXN al mes + IVA, con 52.5 millones de tokens y acceso a todos los agentes disponibles.',
+          en: '$1,999 MXN a month + VAT, with 52.5 million tokens and access to every available agent.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://www.help-ai.mx/',
+      email: 'soporte@help-ai.mx'
+    }
+  },
+
+  {
     slug: 'hexa-group',
     verified: true,
     name: 'Hexa Group',
@@ -1159,6 +1401,108 @@ export const companies: readonly Company[] = [
     }
   },
   {
+    slug: 'hueyas',
+    verified: true,
+    name: 'Hueyas',
+    logo: '/empresas/hueyas.webp',
+    region: {
+      es: 'México',
+      en: 'Mexico'
+    },
+    shortDescription: {
+      es: 'App para coordinar los paseos del perro en casa. Hoy se puede crear la photo card; la app de paseos abre después.',
+      en: 'App to coordinate dog walks at home. The photo card can be created now; the walk app opens later.'
+    },
+    industries: ['software'],
+    problem: {
+      es: 'En una casa con perro se repite la misma pregunta: quién lo sacó hoy, cuánto caminó y si ya cumplió su meta. Esos avisos suelen vivir en el chat familiar.',
+      en: 'In a home with a dog the same question keeps coming back: who walked them today, how far they went and whether the daily goal is done. Those updates usually live in the family chat.'
+    },
+    solution: {
+      es: 'Hueyas se presenta como la app para coordinar los paseos de casa. Cada perro tiene perfil, meta diaria y racha; al salir, la casa puede seguir el recorrido en vivo. Hoy el sitio permite crear una photo card en pixel art. La app de paseos todavía no está abierta: el sitio dice que abrirá después, en grupos pequeños. El mapa en vivo queda solo para quienes forman parte del hogar.',
+      en: 'Hueyas presents itself as the app to coordinate walks at home. Each dog has a profile, a daily goal and a streak; when someone leaves, the household can follow the route live. Today the site lets people create a pixel-art photo card. The walk app is not open yet: the site says it will open later, in small groups. The live map stays visible only to people in the household.'
+    },
+    catalog: [
+      {
+        name: { es: 'Photo card', en: 'Photo card' },
+        description: {
+          es: 'Quiz de 7 preguntas para personalizar al perro y guardar una photo card en pixel art. El sitio indica que no tiene costo.',
+          en: 'A 7-question quiz to personalize the dog and save a pixel-art photo card. The site says it has no cost.'
+        }
+      },
+      {
+        name: { es: 'Casa y paseos', en: 'Home and walks' },
+        description: {
+          es: 'Cuando abra la app: registrar a la jauría, avisar al salir, seguir el mapa en vivo y guardar kilómetros, racha e historial.',
+          en: 'When the app opens: register the pack, notify the home when a walk starts, follow the live map and keep kilometers, streak and history.'
+        }
+      },
+      {
+        name: { es: 'Comunidad', en: 'Community' },
+        description: {
+          es: 'Tabla opcional con foto, nombre y kilómetros. El sitio aclara que no muestra rutas ni ubicación.',
+          en: 'Optional board with photo, name and kilometers. The site states that it does not show routes or location.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://hueyas.com/'
+    }
+  },
+  {
+    slug: 'kairon',
+    verified: false,
+    name: 'KAIRON',
+    logo: '/empresas/kairon.webp',
+    logoInk: true,
+    region: {
+      es: 'Puebla, México',
+      en: 'Puebla, Mexico'
+    },
+    shortDescription: {
+      es: 'Laboratorio de inteligencia aplicada en Puebla: software a la medida que se construye, se mide y se ajusta con evidencia.',
+      en: 'Applied-intelligence lab in Puebla: custom software that is built, measured and adjusted with evidence.'
+    },
+    industries: ['software'],
+    problem: {
+      es: 'La empresa tiene un problema operativo que ya cuesta tiempo o dinero, y el software de catálogo no parte de cómo funciona esa operación. A veces ni siquiera hace falta un sistema nuevo.',
+      en: 'The company has an operational problem that already costs time or money, and catalog software does not start from how that operation actually works. Sometimes a new system is not even the answer.'
+    },
+    solution: {
+      es: 'KAIRON se describe como un laboratorio, no una fábrica. Estudia la operación, construye lo mínimo para probar una hipótesis y mide el cambio en el negocio. El sitio dice que trabaja con pocos clientes a la vez y que la inteligencia artificial amplifica el juicio humano, sin sustituirlo. El primer paso publicado es un diagnóstico de la operación.',
+      en: 'KAIRON describes itself as a lab, not a factory. It studies the operation, builds the smallest piece needed to test a hypothesis and measures the change in the business. The site says it works with few clients at a time and that artificial intelligence amplifies human judgment without replacing it. The published first step is a diagnosis of the operation.'
+    },
+    catalog: [
+      {
+        name: { es: 'Diagnóstico', en: 'Diagnosis' },
+        description: {
+          es: 'Primera conversación sobre la operación, con un agente en línea o por WhatsApp y correo. El sitio indica que lo que se cuenta se usa solo para preparar esa conversación.',
+          en: 'A first conversation about the operation, with an online agent or by WhatsApp and email. The site says what is shared is used only to prepare that conversation.'
+        }
+      },
+      {
+        name: { es: 'Software a la medida', en: 'Custom software' },
+        description: {
+          es: 'Sistemas construidos dentro de la operación real, sin demos de catálogo ni módulos que nadie pidió.',
+          en: 'Systems built inside the real operation, without catalog demos or modules nobody asked for.'
+        }
+      },
+      {
+        name: { es: 'Medición y ajuste', en: 'Measurement and adjustment' },
+        description: {
+          es: 'Se mide qué cambió en el negocio y se ajusta hasta que los números lo confirmen.',
+          en: 'The team measures what changed in the business and adjusts until the numbers confirm it.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://kairon.mx/',
+      email: 'hola@kairon.mx',
+      phone: '+52 55 2103 5366'
+    }
+  },
+
+  {
     slug: 'karggu',
     verified: true,
     name: 'Karggu',
@@ -1191,6 +1535,59 @@ export const companies: readonly Company[] = [
       email: 'admin@karggu.com'
     }
   },
+  {
+    slug: 'keeui',
+    verified: false,
+    name: 'KeeUI Solar',
+    logo: '/empresas/keeui.webp',
+    logoDark: true,
+    region: {
+      es: 'México',
+      en: 'Mexico'
+    },
+    shortDescription: {
+      es: 'Plataforma para profesionales de energía: catálogo, diseño de proyectos solares, irradiancia y capacitación.',
+      en: 'Platform for energy professionals: catalog, solar project design, irradiance and training.'
+    },
+    industries: ['climatech'],
+    problem: {
+      es: 'El integrador pierde tiempo pidiendo catálogos, precios y fichas técnicas en varios lugares, y armar un diseño o una propuesta solar se vuelve un trabajo aparte.',
+      en: 'The installer loses time requesting catalogs, prices and datasheets in several places, and putting together a solar design or proposal becomes a separate job.'
+    },
+    solution: {
+      es: 'KeeUI Solar reúne un catálogo de paneles, inversores, estructura, monitoreo y cargadores para vehículos eléctricos, con precios en tiempo real. La app arma diseños y propuestas con datos técnicos, precios e irradiancia, y la plataforma ofrece training y consultoría para profesionales de energía.',
+      en: 'KeeUI Solar brings together a catalog of panels, inverters, mounting, monitoring and EV chargers, with real-time prices. The app builds designs and proposals from technical data, prices and irradiance, and the platform offers training and consulting for energy professionals.'
+    },
+    catalog: [
+      {
+        name: { es: 'Catálogo de equipo', en: 'Equipment catalog' },
+        description: {
+          es: 'Paneles, inversores, estructuras, monitoreo IoT, cargadores para vehículos eléctricos y seguimiento solar, con precios de distribución y fichas técnicas.',
+          en: 'Panels, inverters, mounting, IoT monitoring, EV chargers and solar tracking, with distributor prices and datasheets.'
+        }
+      },
+      {
+        name: { es: 'Diseño y propuestas', en: 'Design and proposals' },
+        description: {
+          es: 'La app crea diseños y propuestas con datos técnicos, precios e irradiancia solar, y puede generar un reporte automático.',
+          en: 'The app creates designs and proposals with technical data, prices and solar irradiance, and can generate an automatic report.'
+        }
+      },
+      {
+        name: { es: 'Training y consultoría', en: 'Training and consulting' },
+        description: {
+          es: 'Cursos del mercado y consultoría ambiental y de economía circular para proyectos de energía.',
+          en: 'Market courses and environmental and circular-economy consulting for energy projects.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://keeui.com/',
+      email: 'hola@keeui.com',
+      phone: '+52 222 577 8114'
+    }
+  },
+
   {
     slug: 'kigo',
     verified: true,
@@ -1423,6 +1820,108 @@ export const companies: readonly Company[] = [
       phone: '+52 222 190 1740'
     }
   },
+  {
+    slug: 'lenmi',
+    verified: false,
+    name: 'LenMi',
+    logo: '/empresas/lenmi.webp',
+    region: {
+      es: 'México',
+      en: 'Mexico'
+    },
+    shortDescription: {
+      es: 'Adelanto de nómina y beneficios para colaboradores, operados por WhatsApp y sin carga administrativa para la empresa.',
+      en: 'Salary advances and employee benefits, run over WhatsApp and without an administrative load for the company.'
+    },
+    industries: ['hrtech'],
+    problem: {
+      es: 'El colaborador necesita liquidez antes de la quincena, y la empresa no quiere administrar préstamos internos ni cargar con el trámite.',
+      en: 'The employee needs cash before payday, and the company does not want to run internal loans or take on the paperwork.'
+    },
+    solution: {
+      es: 'LenMi ofrece a las empresas un beneficio de adelanto de nómina. El sitio indica que la empresa no asume costos ni pone dinero: LenMi firma convenio, activa a los colaboradores y ejecuta la operación por WhatsApp. Publica tasa desde 6% + IVA, comisión por apertura desde 3.5% + IVA y costo por uso de $129 + IVA, sujeto a revisión. El sitio reporta más de 7 años, más de 50 clientes y más de 30 mil colaboradores registrados.',
+      en: 'LenMi offers companies a salary-advance benefit. The site says the company takes on no cost and puts up no money: LenMi signs an agreement, activates employees and runs the operation over WhatsApp. It publishes a rate from 6% + VAT, an opening fee from 3.5% + VAT and a usage cost of $129 + VAT, subject to review. The site reports more than 7 years, more than 50 clients and more than 30,000 registered employees.'
+    },
+    catalog: [
+      {
+        name: { es: 'Convenio con la empresa', en: 'Company agreement' },
+        description: {
+          es: 'LenMi y la empresa firman convenio, los colaboradores se activan y LenMi ejecuta la carga administrativa.',
+          en: 'LenMi and the company sign an agreement, employees are activated and LenMi runs the administrative work.'
+        }
+      },
+      {
+        name: { es: 'Operación por WhatsApp', en: 'WhatsApp operation' },
+        description: {
+          es: 'El colaborador arma su expediente por WhatsApp para acceder al adelanto, en el canal que ya usa.',
+          en: 'The employee builds their file over WhatsApp to access the advance, on the channel they already use.'
+        }
+      },
+      {
+        name: { es: 'Condiciones publicadas', en: 'Published terms' },
+        description: {
+          es: 'Tasa desde 6% + IVA, comisión por apertura desde 3.5% + IVA y costo por uso de $129 + IVA. El sitio indica que está sujeto a revisión.',
+          en: 'Rate from 6% + VAT, opening fee from 3.5% + VAT and usage cost of $129 + VAT. The site says this is subject to review.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://lenmi.com.mx/',
+      phone: '+52 221 113 1203'
+    }
+  },
+  {
+    slug: 'lombris',
+    verified: false,
+    name: 'Lombris',
+    logo: '/empresas/lombris.webp',
+    region: {
+      es: 'Puebla, México',
+      en: 'Puebla, Mexico'
+    },
+    shortDescription: {
+      es: 'Lombricompostaje para hogar o comercio: transforma residuos orgánicos, recolecta la lombricomposta y la destina a regenerar suelo.',
+      en: 'Vermicomposting for homes or businesses: it transforms organic waste, collects the compost and uses it to regenerate soil.'
+    },
+    industries: ['climatech'],
+    problem: {
+      es: 'Los residuos orgánicos del hogar o del comercio suelen irse a la basura. Separarlos y compostarlos en poco espacio no es evidente, y el suelo en erosión necesita abono.',
+      en: 'Organic waste from a home or a business usually goes out with the trash. Separating and composting it in a small space is not obvious, and eroded soil needs compost.'
+    },
+    solution: {
+      es: 'Lombris ofrece un servicio de transformación de residuos orgánicos con lombricompostaje. El sitio indica que remunera por cada kilo de lombricomposta, la recolecta cada quince días y la prepara para regenerar suelos en erosión, con el objetivo de ayudar a mitigar el cambio climático. El contacto publicado está en Puebla.',
+      en: 'Lombris offers a service that transforms organic waste through vermicomposting. The site says it pays for each kilo of compost, collects it every two weeks and prepares it to regenerate eroded soils, with the aim of helping mitigate climate change. The published contact is in Puebla.'
+    },
+    catalog: [
+      {
+        name: { es: 'Lombrigranja', en: 'Worm farm' },
+        description: {
+          es: 'Sistema para hacer lombricomposta en casa o comercio, incluso en un espacio reducido y sin jardín.',
+          en: 'A system to make vermicompost at home or in a business, including in a small space and without a garden.'
+        }
+      },
+      {
+        name: { es: 'Recolección quincenal', en: 'Biweekly collection' },
+        description: {
+          es: 'Lombris recolecta la lombricomposta cada quince días para prepararla y destinarla a la regeneración de suelos.',
+          en: 'Lombris collects the vermicompost every two weeks to prepare it and use it for soil regeneration.'
+        }
+      },
+      {
+        name: { es: 'Incentivos e impacto', en: 'Incentives and impact' },
+        description: {
+          es: 'El sitio describe una remuneración por kilo producido y una plataforma de incentivos e impacto.',
+          en: 'The site describes payment per kilo produced and an incentives and impact platform.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://lombrisweb.zentro.com.mx/',
+      email: 'contact@lombris.com',
+      phone: '+52 221 647 5907'
+    }
+  },
+
   {
     slug: 'luyoa',
     verified: true,
@@ -2237,6 +2736,58 @@ export const companies: readonly Company[] = [
     }
   },
   {
+    slug: 'propia',
+    verified: false,
+    name: 'Propia',
+    logo: '/empresas/propia.webp',
+    logoInk: true,
+    region: {
+      es: 'Puebla, México',
+      en: 'Puebla, Mexico'
+    },
+    shortDescription: {
+      es: 'Plataforma inmobiliaria de México: el dueño manda fotos y un mensaje, y la IA arma el anuncio de renta o venta.',
+      en: 'Mexican real-estate platform: the owner sends photos and a message, and AI builds the rental or sale listing.'
+    },
+    industries: ['proptech'],
+    problem: {
+      es: 'Publicar una casa, un departamento, un terreno o un local suele pedir formularios largos. Quien busca, compara y agenda visitas necesita la ficha completa y el mapa.',
+      en: 'Listing a house, apartment, lot or commercial space usually means long forms. People who search, compare and book visits need a complete listing and a map.'
+    },
+    solution: {
+      es: 'Propia deja publicar enviando fotos y una descripción por mensaje. La IA arma el anuncio con precio, ubicación, recámaras, baños y más. El sitio indica que publicar es gratis y reporta más de 1,000 miembros en la comunidad. La app permite buscar, comparar y agendar visitas, incluidos open houses con QR. El aviso de privacidad identifica a PROPIA SOLUTIONS, S.A. de C.V., con domicilio en Puebla.',
+      en: 'Propia lets people publish by sending photos and a description in a message. The AI builds the listing with price, location, bedrooms, bathrooms and more. The site says publishing is free and reports more than 1,000 community members. The app lets people search, compare and book visits, including open houses with a QR code. The privacy notice identifies PROPIA SOLUTIONS, S.A. de C.V., with an address in Puebla.'
+    },
+    catalog: [
+      {
+        name: { es: 'Publicación por mensaje', en: 'Listing by message' },
+        description: {
+          es: 'El dueño manda fotos y una descripción. La IA arma el anuncio y lo publica, sin formularios.',
+          en: 'The owner sends photos and a description. The AI builds the listing and publishes it, without forms.'
+        }
+      },
+      {
+        name: { es: 'App de búsqueda', en: 'Search app' },
+        description: {
+          es: 'Feed de propiedades en venta y renta, con filtros por tipo, zona y precio, y búsqueda en el mapa.',
+          en: 'Feed of properties for sale and rent, with filters by type, area and price, and map search.'
+        }
+      },
+      {
+        name: { es: 'Open houses con QR', en: 'Open houses with QR' },
+        description: {
+          es: 'Registro a eventos y entrada al open house mostrando el boleto con QR.',
+          en: 'Event registration and open-house entry by showing the QR ticket.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://propia.dev/',
+      email: 'soporte@propia.dev'
+    }
+  },
+
+  {
     slug: 'quetzalli-ia',
     verified: true,
     name: 'Quetzalli IA',
@@ -2632,6 +3183,70 @@ export const companies: readonly Company[] = [
     }
   },
   {
+    slug: 'softgas',
+    verified: false,
+    name: 'Softgas',
+    logo: '/empresas/softgas.webp',
+    region: {
+      es: 'Puebla, México',
+      en: 'Puebla, Mexico'
+    },
+    location: {
+      address: 'Teziutlán Norte #32, Col. La Paz, C.P. 72160, Puebla, Puebla',
+      lat: 19.058520,
+      lng: -98.226239,
+    },
+    shortDescription: {
+      es: 'Software regulatorio para estaciones de servicio: SASISOPA, bitácoras, requisitos legales y programa anual.',
+      en: 'Regulatory software for gas stations: SASISOPA, logbooks, legal requirements and the annual program.'
+    },
+    industries: ['software'],
+    problem: {
+      es: 'La estación de servicio tiene que cumplir ASEA, CRE, SENER, PROFECO, STPS y Protección Civil. Sin un control de bitácoras, vencimientos y SASISOPA, el riesgo de multa y el gasto operativo suben.',
+      en: 'A gas station has to comply with ASEA, CRE, SENER, PROFECO, STPS and civil protection. Without control of logbooks, due dates and SASISOPA, the risk of fines and operating cost goes up.'
+    },
+    solution: {
+      es: 'Softgas es una plataforma para llevar el control regulatorio de la estación de servicio. Incluye implementación de SASISOPA conforme a las disposiciones de la ASEA, bitácoras, requisitos legales, programa anual, capacitación e indicadores. El sitio publica pago anual de $26,500 para 1 a 5 estaciones y $17,999 por volumen.',
+      en: 'Softgas is a platform for keeping regulatory control of a gas station. It includes SASISOPA implementation under ASEA rules, logbooks, legal requirements, the annual program, training and indicators. The site publishes an annual fee of $26,500 for 1 to 5 stations and $17,999 for volume.'
+    },
+    catalog: [
+      {
+        name: { es: 'SASISOPA', en: 'SASISOPA' },
+        description: {
+          es: 'Gestión en línea del Sistema de Administración de Seguridad Industrial, Seguridad Operativa y Protección al Medio Ambiente, con los elementos de las disposiciones de la ASEA.',
+          en: 'Online management of the industrial safety, operational safety and environmental protection system, with the elements required by ASEA rules.'
+        }
+      },
+      {
+        name: { es: 'Bitácoras', en: 'Logbooks' },
+        description: {
+          es: 'Registro de mantenimiento, descarga de producto, desviaciones de balance, limpiezas e incidentes. El sitio cita la NOM-005-ASEA-2016 para el uso de software en bitácoras.',
+          en: 'Records of maintenance, product unloading, balance deviations, cleaning, and incidents. The site cites NOM-005-ASEA-2016 for the use of software in logbooks.'
+        }
+      },
+      {
+        name: { es: 'Requisitos legales', en: 'Legal requirements' },
+        description: {
+          es: 'Estatus frente a ASEA, CRE, SENER, PROFECO, STPS y Protección Civil, con calendario de vencimientos y respaldo para auditoría.',
+          en: 'Status against ASEA, CRE, SENER, PROFECO, STPS and civil protection, with a due-date calendar and backup for audits.'
+        }
+      },
+      {
+        name: { es: 'Planes anuales', en: 'Annual plans' },
+        description: {
+          es: 'El sitio publica $26,500 de pago anual para 1 a 5 estaciones y $17,999 de pago anual por volumen.',
+          en: 'The site publishes an annual fee of $26,500 for 1 to 5 stations and $17,999 for volume.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://softgas.mx/',
+      email: 'contacto@softgas.mx',
+      phone: '222 277 2746'
+    }
+  },
+
+  {
     slug: 'taxbox',
     verified: true,
     name: 'Taxbox',
@@ -2784,6 +3399,70 @@ export const companies: readonly Company[] = [
     }
   },
   {
+    slug: 'tu-repa',
+    verified: true,
+    name: 'Tu Repa',
+    logo: '/empresas/tu-repa.webp',
+    region: {
+      es: 'Veracruz, México',
+      en: 'Veracruz, Mexico'
+    },
+    shortDescription: {
+      es: 'Delivery, tienda en línea, links de pago y lealtad para negocios que venden desde casa, sin abrir un local.',
+      en: 'Delivery, an online store, payment links and loyalty for businesses that sell from home, without opening a shop.'
+    },
+    industries: ['logistics', 'retailtech'],
+    problem: {
+      es: 'Quien vende desde la cocina necesita recibir pedidos, cobrar y mandar el envío sin abrir un local. Buscar repartidor en grupos y perseguir pagos deja la operación suelta.',
+      en: 'Someone selling from the kitchen needs to take orders, get paid and send the delivery without opening a shop. Looking for a rider in group chats and chasing payments leaves the operation in pieces.'
+    },
+    solution: {
+      es: 'Tu Repa reúne, para negocios desde casa, repartidores, una tienda en línea con pedidos por WhatsApp, links de pago y tarjetas de lealtad en un solo panel. El delivery opera en Veracruz y Boca del Río: el negocio pide un repartidor, el envío se cotiza por ruta en moto y lo paga el cliente. La tienda en línea y el punto de venta funcionan en cualquier ciudad. Los planes son mensuales, con IVA incluido, y los primeros 7 días son gratis.',
+      en: 'Tu Repa brings together, for home businesses, riders, an online store with WhatsApp orders, payment links and loyalty cards in one panel. Delivery operates in Veracruz and Boca del Río: the business requests a rider, the trip is quoted by motorcycle route and the customer pays it. The online store and the point of sale work in any city. Plans are monthly, VAT included, and the first 7 days are free.'
+    },
+    catalog: [
+      {
+        name: { es: 'Delivery', en: 'Delivery' },
+        description: {
+          es: 'El negocio pide un repartidor desde el panel y recoge en la casa. El envío lo paga el cliente. El sitio indica que no cobra comisión por los envíos del cotizador. Horario publicado: lunes a viernes de 9:00 a 22:30; sábado y domingo desde las 8:30.',
+          en: 'The business requests a rider from the panel and the pickup is at the home. The customer pays the trip. The site says it charges no commission on quoted deliveries. Published hours: Monday to Friday from 9:00 to 22:30; Saturday and Sunday from 8:30.'
+        }
+      },
+      {
+        name: { es: 'Tienda en línea', en: 'Online store' },
+        description: {
+          es: 'Catálogo con link propio. El cliente elige productos y el pedido llega completo por WhatsApp. Incluye punto de venta para cobrar y llevar cuentas.',
+          en: 'A catalog with its own link. The customer picks products and the full order arrives on WhatsApp. It includes a point of sale to charge and keep the books.'
+        }
+      },
+      {
+        name: { es: 'Pagos', en: 'Payments' },
+        description: {
+          es: 'Link de pago con Chain.mx para cobrar con débito, crédito o transferencia antes de que salga el pedido. El sitio indica que va incluido con Delivery.',
+          en: 'A Chain.mx payment link to charge by debit, credit or transfer before the order leaves. The site says it is included with Delivery.'
+        }
+      },
+      {
+        name: { es: 'Lealtad', en: 'Loyalty' },
+        description: {
+          es: 'Tarjetas de lealtad con sellos. El negocio carga a sus clientes desde el panel y ellos juntan sellos para un premio.',
+          en: 'Loyalty cards with stamps. The business loads its customers from the panel and they collect stamps toward a reward.'
+        }
+      },
+      {
+        name: { es: 'Planes', en: 'Plans' },
+        description: {
+          es: 'Delivery $750 al mes, tienda en línea $500 al mes y Delivery + Tienda $1,100 al mes, IVA incluido. 7 días gratis y, si no se usó el producto, 30 días para pedir reembolso.',
+          en: 'Delivery $750 a month, online store $500 a month and Delivery + Store $1,100 a month, VAT included. 7 free days and, if the product was not used, 30 days to request a refund.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://www.turepa.mx/casa',
+      phone: '+52 55 2264 2172'
+    }
+  },
+  {
     slug: 'wepadel',
     verified: true,
     name: 'WePadel',
@@ -2921,6 +3600,65 @@ export const companies: readonly Company[] = [
       phone: '+52 81 2608 5317'
     }
   },
+  {
+    slug: 'zealix',
+    verified: false,
+    name: 'Zealix',
+    logo: '/empresas/zealix.webp',
+    logoInk: true,
+    region: {
+      es: 'México',
+      en: 'Mexico'
+    },
+    shortDescription: {
+      es: 'Software de gestión para restaurantes: mesas, punto de venta, inventario, cocina, facturación SAT y el asistente Zea.',
+      en: 'Restaurant management software: tables, point of sale, inventory, kitchen, SAT invoicing and the Zea assistant.'
+    },
+    industries: ['retailtech'],
+    problem: {
+      es: 'El restaurante opera mesas, inventario, cocina, caja y facturación en herramientas sueltas. Sin esa conexión, el equipo pierde tiempo y el dueño no ve la operación en el momento.',
+      en: 'The restaurant runs tables, inventory, kitchen, cash desk and invoicing in separate tools. Without that connection, the team loses time and the owner does not see the operation as it happens.'
+    },
+    solution: {
+      es: 'Zealix reúne menús, inventario, mesas, órdenes, cocina, ventas, reportes y permisos. El sitio reporta más de 15 mil órdenes procesadas y planes por sucursal desde $999 MXN al mes, IVA incluido. Zea, el asistente de la plataforma, consulta información y prepara acciones según el plan y los permisos. La marca es operada por Zealix LLC y el país de operación publicado es México.',
+      en: 'Zealix brings together menus, inventory, tables, orders, kitchen, sales, reports and permissions. The site reports more than 15,000 orders processed and plans per location from $999 MXN a month, VAT included. Zea, the platform assistant, looks up information and prepares actions according to the plan and permissions. The brand is operated by Zealix LLC and the published country of operation is Mexico.'
+    },
+    catalog: [
+      {
+        name: { es: 'Punto de venta y mesas', en: 'Point of sale and tables' },
+        description: {
+          es: 'Mesas, mostrador y para llevar, cuentas divididas, descuentos, propinas, caja y corte guiado.',
+          en: 'Tables, counter and takeaway, split checks, discounts, tips, cash desk and guided close-out.'
+        }
+      },
+      {
+        name: { es: 'Inventario y cocina', en: 'Inventory and kitchen' },
+        description: {
+          es: 'Platillos, menús, combos y recetas. En planes superiores: pantalla de cocina, inventario con subrecetas, reservaciones y Uber Eats.',
+          en: 'Dishes, menus, combos and recipes. On higher plans: kitchen display, inventory with sub-recipes, reservations and Uber Eats.'
+        }
+      },
+      {
+        name: { es: 'Planes', en: 'Plans' },
+        description: {
+          es: 'Esencial $999, Profesional $1,799 y Premium $2,599 MXN al mes por sucursal, IVA incluido y sin plazo forzoso. Cadena de 10 sucursales o más: desde $2,190 MXN al mes por sucursal con contrato anual.',
+          en: 'Essential $999, Professional $1,799 and Premium $2,599 MXN a month per location, VAT included and with no lock-in. Chains of 10 or more locations: from $2,190 MXN a month per location with an annual contract.'
+        }
+      },
+      {
+        name: { es: 'Zea', en: 'Zea' },
+        description: {
+          es: 'Asistente que consulta información, resume el contexto y prepara acciones. El alcance depende del plan, los permisos y los datos registrados.',
+          en: 'Assistant that looks up information, summarizes context and prepares actions. Scope depends on the plan, permissions and recorded data.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://zealix.io/',
+      email: 'hola@zealix.io'
+    }
+  },
+
   {
     slug: 'supercool',
     kind: 'apoyo',

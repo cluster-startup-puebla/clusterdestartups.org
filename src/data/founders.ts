@@ -375,6 +375,18 @@ export const founders: readonly Founder[] = [
       en: "CTO of ETER, leading architecture and security. He is a senior engineer at Apple, with a master's in artificial intelligence and more than a decade building critical software.",
     },
   },
+  {
+    slug: "angeles-marcial-mejia",
+    verified: false,
+    woman: true,
+    name: "Ángeles Marcial Mejía",
+    role: "Cofundadora",
+    companySlug: "earth-iot",
+    bio: {
+      es: "Cofundadora de EARTH IoT. El sitio recoge su visión de que la tecnología y la información se conviertan en acciones que transformen el campo mexicano, desde la comunidad.",
+      en: "Co-founder of EARTH IoT. She is quoted on the site saying that technology and information should become actions that transform Mexican farming, from the community.",
+    },
+  },
 ];
 
 export function getFounder(slug: string) {
