@@ -56,6 +56,10 @@ ErrorDocument 404 /404.html
     Header set Cache-Control "public, max-age=604800"
   </FilesMatch>
 
+  <If "%{REQUEST_URI} =~ m#^/(empresas|og|apoyo|fundadores)/#">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </If>
+
   <If "%{REQUEST_URI} =~ m#^/_next/static/#">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </If>

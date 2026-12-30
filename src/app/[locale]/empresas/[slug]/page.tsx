@@ -121,7 +121,7 @@ export async function CompanyDetail({
       )}
 
       <header className="mt-10 flex flex-col gap-5 sm:flex-row sm:items-center sm:gap-7">
-        <CompanyLogo name={company.name} logo={company.logo} className="size-20" dark={company.logoDark} ink={company.logoInk} />
+        <CompanyLogo name={company.name} logo={company.logo} className="h-20 w-40" dark={company.logoDark} ink={company.logoInk} />
         <div>
           <h1 className="text-h1 font-display text-ink">
             {company.name}{" "}

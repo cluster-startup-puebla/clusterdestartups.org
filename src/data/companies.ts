@@ -1065,7 +1065,7 @@ export const companies: readonly Company[] = [
     slug: 'fytic',
     verified: true,
     name: 'FyTic',
-    logo: '/empresas/fytic.webp',
+    logo: '/empresas/fytic-lockup.webp',
     logoInk: true,
     region: {
       es: 'Monterrey y Ciudad de México, México',
