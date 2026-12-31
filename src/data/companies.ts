@@ -2101,6 +2101,79 @@ export const companies: readonly Company[] = [
     }
   },
   {
+    slug: 'mrfactura',
+    verified: false,
+    name: 'MrFactura',
+    logo: '/empresas/mrfactura.webp',
+    logoInk: true,
+    region: {
+      es: 'Puebla y Ciudad de México, México',
+      en: 'Puebla and Mexico City, Mexico'
+    },
+    shortDescription: {
+      es: 'Software de facturación electrónica CFDI 4.0 con múltiples razones sociales, autofacturación y conciliación de pagos por SPEI.',
+      en: 'Electronic invoicing software for CFDI 4.0 with multiple legal entities, self-invoicing and SPEI payment reconciliation.'
+    },
+    industries: ['taxtech'],
+    problem: {
+      es: 'Una empresa mexicana debe emitir CFDI 4.0 ante el SAT para ingresos, honorarios, arrendamiento, Carta Porte, notas de crédito y complementos de pago. Cuando operan varias razones sociales o hay cobros recurrentes, la facturación se reparte entre capturas manuales, hojas de cálculo y una cobranza que no se concilia con los pagos que llegan.',
+      en: 'A Mexican company must issue CFDI 4.0 to the SAT for income, fees, rent, Carta Porte, credit notes and payment complements. With several legal entities or recurring charges, invoicing gets split across manual entry, spreadsheets and collections that are not reconciled with incoming payments.'
+    },
+    solution: {
+      es: 'MrFactura es una plataforma web de facturación electrónica para empresas mexicanas. Emite CFDI 4.0 timbrados por FacturaHoy, PAC autorizado por el SAT (55708), y reúne varias razones sociales y sucursales en una cuenta con un pool común de timbres. Incluye autofacturación para clientes, cotizaciones que se convierten en factura, agente de IA, conexión con el SAT, integraciones con Shopify, WooCommerce, Amazon, Odoo, Cloudbeds, Poster POS, CONTPAQi, Aspel SAE y Microsip, API abierta y un servidor MCP para facturar desde Claude, ChatGPT y otros asistentes. También gestiona cobranza y facturación automática con conciliación de pagos por SPEI.',
+      en: 'MrFactura is a web-based electronic invoicing platform for Mexican companies. It issues CFDI 4.0 stamped by FacturaHoy, a SAT-authorized PAC (55708), and brings several legal entities and branches into one account with a shared pool of stamps. It includes self-invoicing for customers, quotes that turn into invoices, an AI agent, a SAT connection, integrations with Shopify, WooCommerce, Amazon, Odoo, Cloudbeds, Poster POS, CONTPAQi, Aspel SAE and Microsip, an open API and an MCP server to invoice from Claude, ChatGPT and other assistants. It also manages collections and automatic invoicing with SPEI payment reconciliation.'
+    },
+    catalog: [
+      {
+        name: { es: 'Facturación CFDI 4.0', en: 'CFDI 4.0 invoicing' },
+        description: {
+          es: 'Factura de ingreso, recibo de honorarios, recibo de arrendamiento, Carta Porte, nota de crédito y complemento de pago, con PDF y XML válidos ante el SAT. El sitio promete la primera factura en menos de 3 minutos y ofrece 14 días gratis con 20 timbres sin tarjeta.',
+          en: 'Income invoices, fee receipts, rent receipts, Carta Porte, credit notes and payment complements, with PDF and XML valid before the SAT. The site promises the first invoice in under 3 minutes and offers 14 days free with 20 stamps and no card.'
+        }
+      },
+      {
+        name: { es: 'Multi razón social', en: 'Multiple legal entities' },
+        description: {
+          es: 'Varias razones sociales y sucursales en una misma cuenta, con usuarios ilimitados y un pool compartido de timbres. La cantidad de empresas y timbres disponibles depende del plan contratado.',
+          en: 'Several legal entities and branches in one account, with unlimited users and a shared pool of stamps. The number of companies and stamps available depends on the plan.'
+        }
+      },
+      {
+        name: { es: 'Autofacturación', en: 'Self-invoicing' },
+        description: {
+          es: 'Portal de autofacturación conectado a pedidos para que los clientes generen sus propias facturas, personalizable con logo, colores, datos de contacto y URL propia; incluye un QR imprimible. Está disponible en todos los planes.',
+          en: 'A self-invoicing portal tied to orders so customers can generate their own invoices, customizable with a logo, colors, contact details and its own URL; it includes a printable QR. Available on all plans.'
+        }
+      },
+      {
+        name: { es: 'Cobranza y facturación automática', en: 'Collections and automatic invoicing' },
+        description: {
+          es: 'Programación semanal, quincenal, mensual o bimestral de facturas y cobros, con calendario y recordatorios. La conciliación automática SPEI se cobra por cada transferencia recibida ($10 + IVA más el timbre) y requiere contratación especial.',
+          en: 'Weekly, biweekly, monthly or bimonthly scheduling of invoices and collections, with a calendar and reminders. Automatic SPEI reconciliation is charged per incoming transfer ($10 MXN plus VAT plus the stamp) and requires a separate agreement.'
+        }
+      },
+      {
+        name: { es: 'MCP y API', en: 'MCP and API' },
+        description: {
+          es: 'Servidor MCP oficial para consultar, emitir y cancelar CFDI desde Claude, ChatGPT, Cursor, VS Code y otros asistentes compatibles, y API REST para conectar un ERP, una tienda en línea o un desarrollo propio.',
+          en: 'An official MCP server to query, issue and cancel CFDIs from Claude, ChatGPT, Cursor, VS Code and other compatible assistants, plus a REST API to connect an ERP, an online store or custom software.'
+        }
+      },
+      {
+        name: { es: 'Planes', en: 'Plans' },
+        description: {
+          es: 'Planes mensuales o anuales con IVA incluido: Mister, Master, Sir y Lord. Los anuales van de $499 a $1,899 MXN y los mensuales de $80 a $316 MXN. Los timbres comprados aparte no vencen y son acumulables.',
+          en: 'Monthly or annual plans with VAT included: Mister, Master, Sir and Lord. Annual plans range from $499 to $1,899 MXN and monthly ones from $80 to $316 MXN. Stamps bought separately do not expire and accumulate.'
+        }
+      }
+    ],
+    contact: {
+      website: 'https://mrfactura.com/',
+      email: 'soporte@mrfactura.com',
+      phone: '+52 222 277 2967'
+    }
+  },
+  {
     slug: 'naaleens',
     verified: true,
     name: 'Naaleens',
