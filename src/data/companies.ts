@@ -719,7 +719,7 @@ export const companies: readonly Company[] = [
 
   {
     slug: 'eter',
-    verified: false,
+    verified: true,
     name: 'ETER',
     logo: '/empresas/eter.webp',
     region: {
